@@ -60,3 +60,12 @@ h3 { margin: 0 0 .45rem; font-size: 1.15rem; line-height: 1.45; }
 .brand span { font-size: .9rem; }
 .member-grid h3 span { color: var(--blue); font-weight: 500; }
 .member-grid p + p { margin-top: .6rem; }
+
+.member-photo {
+  display: block;
+  width: min(100%, 9rem);
+  height: auto;
+  aspect-ratio: 1;
+  margin-bottom: .85rem;
+  border-radius: .3rem;
+}
