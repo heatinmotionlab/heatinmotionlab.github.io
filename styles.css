@@ -48,3 +48,27 @@ section { border-top: 2px solid #88b6ab; }
 h2 { font-family: Georgia, serif; font-size: 2rem; margin-bottom: .5rem; }
 p { margin-top: 0; line-height: 1.6; }
 footer { padding-block: 1.5rem; border-top: 1px solid #c5dbd5; }
+
+.hero p { margin-bottom: 1rem; }
+.hero .subtitle { margin: 1.25rem 0 0; font-size: clamp(1.1rem, 3vw, 1.6rem); }
+h1 { font-size: clamp(3rem, 9vw, 7rem); }
+main { row-gap: 3rem; }
+#people { grid-column: 1 / -1; }
+h2 span, h3 span { color: #416468; font-family: system-ui, sans-serif; font-size: .65em; }
+main a { color: #175f58; text-underline-offset: .2em; }
+.topics, .papers { padding-inline-start: 1.25rem; line-height: 1.65; }
+.profile {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr);
+  gap: 1.5rem 2rem;
+  margin-top: 1.25rem;
+}
+.profile img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: .25rem; }
+.profile h3 { margin: 0 0 .5rem; font-size: 1.6rem; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 0; margin: 0; list-style: none; }
+.papers li + li { margin-top: .8rem; }
+.papers small { display: block; color: #416468; }
+@media (max-width: 35rem) {
+  .profile { grid-template-columns: 1fr; }
+  .profile img { max-width: 9rem; }
+}
