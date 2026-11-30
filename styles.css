@@ -220,3 +220,19 @@ a.cover-pane:focus-visible { outline-color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   a.cover-pane { transition: none; }
 }
+
+.header-inner .brand { flex-direction: row; align-items: center; gap: var(--space-1); }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+.brand-mark img { display: block; object-fit: contain; transform: scale(1.85); }
+.brand .brand-name { font-size: inherit; line-height: 1.35; }
+.brand-name [lang] { display: block; }
+.social-codes { max-width: 36rem; }
+.social-codes a { display: block; min-height: var(--control-height); }
+.social-codes img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
