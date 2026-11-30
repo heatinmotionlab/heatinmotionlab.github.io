@@ -1,10 +1,15 @@
 # Heat in Motion Lab
 
-Starter repository for the lab website. Edit the Research, People, Publications,
-and Contact sections in index.html. Appearance is controlled by styles.css.
-
+Static website for the Urban Thermal Environment, Behavior and Health research team.
 Open index.html locally to preview. No build or dependencies are required.
 
-For GitHub Pages, use a repository named heatinmotionlab.github.io under
-heatinmotionlab. In Settings > Pages, select Deploy from a branch, then main
-and / (root). The expected address is https://heatinmotionlab.github.io/.
+- index.html contains the homepage and recent publications.
+- research.html contains research themes.
+- publications.html contains the selected publication list. Set data-year and
+  data-theme on new entries to include them in the filters.
+- people.html contains team profiles.
+- about.html contains the lab introduction and contact details.
+- styles.css is shared across pages.
+
+For GitHub Pages, open Settings > Pages, choose Deploy from a branch, and
+select main and / (root). The expected address is https://heatinmotionlab.github.io/.
