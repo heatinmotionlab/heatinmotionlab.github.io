@@ -30,3 +30,9 @@ document.addEventListener("pointerdown", event => {
     reveal(null);
   }
 });
+
+const featureFigure = document.querySelector('.feature-figure');
+featureFigure?.addEventListener('click', () => {
+  const flipped = featureFigure.getAttribute('aria-pressed') === 'true';
+  featureFigure.setAttribute('aria-pressed', String(!flipped));
+});
