@@ -15,6 +15,24 @@
   --teal: var(--ink-white);
   --line: #f4f5ee55;
   color-scheme: dark;
+  font-size: 93.75%;
+}
+h1 { font-size: clamp(1.75rem, 3.5vw, 2.75rem); }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.05rem; }
+.hero, .section { padding-block: var(--space-3); }
+.cover-title h1 { font-size: clamp(1.75rem, 3.65vw, 2.85rem); }
+.cover-pane strong { font-size: clamp(1rem, 1.85vw, 1.45rem); }
+.home-gallery .home-feature h3 { font-size: clamp(1.25rem, 2.35vw, 1.9rem); }
+.gallery-feature-image { max-height: 200px; }
+.people-profile h3 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+#jin-rui .people-profile img { width: clamp(7rem, 16vw, 9rem); }
+#team .member-photo { width: min(100%, 120px); }
+@media (min-width: 44.01rem) {
+  .photo-grid {
+    grid-template-rows: repeat(3, minmax(120px, 1fr));
+    min-height: min(55svh, 520px);
+  }
 }
 .journal-home { --header-ground: var(--surface); }
 .hero, .section { border-bottom: 0; }
@@ -31,7 +49,7 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .research-page main > .section {
   --topic-tint: #5ea9e25c;
   margin-block: var(--space-3);
-  padding: var(--space-3) clamp(16px, 4vw, 32px);
+  padding: var(--space-2) clamp(16px, 4vw, 32px);
   background: linear-gradient(125deg, var(--topic-tint), #447dbb1f);
   border: 1px solid #cbe7ff50;
   border-radius: var(--radius);
