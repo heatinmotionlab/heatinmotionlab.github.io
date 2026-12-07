@@ -15,7 +15,8 @@
   --space-2: 16px;
   --space-3: 24px;
   --space-4: 32px;
-  --radius: 8px;
+  --radius: 16px;
+  --card-shadow: 0 2px 8px rgb(35 35 34 / 5%);
   --control-height: 44px;
   color-scheme: light;
   font-family: system-ui, "Microsoft YaHei", sans-serif;
@@ -332,7 +333,7 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 .home-feature h3 { font-family: var(--serif); font-size: clamp(1.65rem, 4vw, 3rem); }
 .home-feature p { max-width: 36ch; }
 .editorial-link { display: inline-flex; min-height: var(--control-height); align-items: center; }
-.home-research-layout .research-index { border-bottom: 1px solid var(--line); }
+
 .home-digest .section { min-width: 0; }
 .home-digest time { color: var(--muted); font-family: var(--mono); }
 .home-people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 88px), 1fr)); gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
@@ -341,4 +342,36 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 @media (max-width: 44rem) {
   .home-research-layout, .home-digest { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .home-research-layout { gap: var(--space-2); }
+}
+
+/* Shared surfaces for content cards and expandable rows. */
+.home-feature,
+.home-digest .paper,
+.home-digest aside > .section,
+.home-people a,
+.research-index > li,
+.research-page main > .section,
+.people-profile,
+.member-grid > li,
+.guide-result {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: var(--card-shadow);
+}
+.research-index, .home-digest .papers, .home-digest aside { display: grid; gap: var(--space-1); align-content: start; }
+.home-feature, .home-digest aside > .section, .guide-result { padding: var(--space-3); }
+.home-digest aside { padding-block: var(--space-4); gap: var(--space-2); }
+.home-digest aside > .section > p:last-child { margin-bottom: 0; }
+.home-digest .paper, .home-people a { padding: var(--space-2); }
+.home-people a { text-decoration: none; }
+.home-people a:hover span { text-decoration: underline; }
+.research-index > li { padding: 0 var(--space-2); }
+.research-index .topic-description { padding-top: var(--space-1); }
+.research-index details[open] summary { border-bottom: 1px solid var(--line); }
+.research-page main > .section { padding: var(--space-3); margin-block: var(--space-2); }
+.research-page main > .section:last-child { margin-bottom: var(--space-4); }
+@media (max-width: 44rem) {
+  .home-digest aside { padding-block: var(--space-2); }
+  .home-feature, .home-digest aside > .section, .guide-result { padding: var(--space-2); }
 }
