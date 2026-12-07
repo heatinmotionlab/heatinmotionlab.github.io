@@ -415,13 +415,13 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
   .home-feature, .home-digest aside > .section, .guide-result { padding: var(--space-2); }
 }
 
-.site-footer { background: #1c1b1b; color: #e7e3de; padding-block: var(--space-4) var(--space-2); }
+.site-footer { background: #101010; color: #e7e3de; padding-block: var(--space-4) var(--space-2); }
 .site-footer > .wrap { width: min(90rem, calc(100% - var(--space-4))); }
 .footer-columns, .footer-info { display: grid; gap: var(--space-3); }
 .footer-columns { grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: var(--space-4); }
 .footer-info { grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #68615f; padding-top: var(--space-2); }
 .site-footer h2 { font: 700 1rem/1.4 system-ui, sans-serif; color: #fff; margin-bottom: var(--space-2); }
-.site-footer h2 { padding-bottom: var(--space-1); border-bottom: 1px solid #494342; }
+
 .site-footer p, .site-footer ul { margin: 0 0 var(--space-2); }
 .site-footer ul { list-style: none; padding: 0; }
 .site-footer a { color: #f7f1ec; display: inline-flex; align-items: center; min-height: var(--control-height); }
@@ -444,3 +444,9 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 .footer-positions a { display: flex; flex-wrap: wrap; gap: var(--space-1); align-content: center; }
 .footer-positions span { color: #c8bfb9; }
 .research-index .topic-description ul > li { border: 0; box-shadow: none; padding: 0; background: transparent; display: list-item; }
+
+.site-footer .footer-social ul { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.footer-social a { min-width: var(--control-height); justify-content: center; }
+.footer-social img { display: block; filter: invert(1); opacity: .82; }
+.footer-social a:hover img, .footer-social a:focus-visible img { opacity: 1; }
+.site-footer .footer-team-extra { margin-top: var(--space-3); }
