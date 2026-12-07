@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="footer-compact.css?v=3">
   <link rel="stylesheet" href="home-team.css">
   <link rel="stylesheet" href="home-gallery.css">
-  <link rel="stylesheet" href="blueprint.css?v=home-layout-1">
+  <link rel="stylesheet" href="blueprint.css?v=member-carousel-1">
+  <script src="home-team.js" defer></script>
 </head>
 <body class="journal-home">
   <a class="skip" href="#main">跳到主要内容</a>
@@ -31,7 +32,7 @@
   <main id="main">
     <section class="hero photo-hero" aria-labelledby="lab-title">
       <div class="wrap photo-grid">
-        <img class="cover-photo" src="assets/lab-meeting.jpg" alt="热动城市课题组成员围桌讨论">
+        <img class="cover-photo" src="assets/lab-meeting-table.jpg" alt="热动城市课题组成员围桌讨论">
         <div class="cover-pane cover-title"><div class="cover-face">
           <p class="eyebrow" lang="en">Heat in Motion Lab</p>
           <h1 id="lab-title">热动城市课题组</h1>
@@ -72,7 +73,8 @@
     </aside>
     </div>
     <section class="section" aria-labelledby="people"><div class="section-head"><h2 id="people">团队成员</h2><a href="people.html" target="_blank" rel="noopener">查看成员页</a></div>
-      <ul class="home-people"><li><a href="people.html#jin-rui" target="_blank" rel="noopener"><img src="assets/jin-rui-portrait.jpg" alt="" loading="lazy" width="96" height="96"><span>芮今</span></a></li><li><a href="people.html#yixuan-jiang" target="_blank" rel="noopener"><img src="assets/yixuan-jiang.jpg" alt="" loading="lazy" width="96" height="96"><span>江易璇</span></a></li><li><a href="people.html#weisong-sun" target="_blank" rel="noopener"><img src="assets/weisong-sun.jpg" alt="" loading="lazy" width="96" height="96"><span>孙玮崧</span></a></li><li><a href="people.html#xiao-wang" target="_blank" rel="noopener"><img src="assets/xiao-wang.jpg" alt="" loading="lazy" width="96" height="96"><span>王肖</span></a></li><li><a href="people.html#xinyu-wang" target="_blank" rel="noopener"><img src="assets/xinyu-wang.jpg" alt="" loading="lazy" width="96" height="96"><span>王新宇</span></a></li><li><a href="people.html#kexin-zhang" target="_blank" rel="noopener"><img src="assets/kexin-zhang.jpg" alt="" loading="lazy" width="96" height="96"><span>张可心</span></a></li><li><a href="people.html#ziyun-zhou" target="_blank" rel="noopener"><img src="assets/ziyun-zhou.jpg" alt="" loading="lazy" width="96" height="96"><span>周子筠</span></a></li></ul>
+      <div class="home-people"><a href="people.html#jin-rui" target="_blank" rel="noopener"><img src="assets/jin-rui-portrait.jpg" alt="" loading="lazy" width="96" height="96"><span>芮今</span></a><ul class="home-people-track" id="home-people-track"><li><a href="people.html#yixuan-jiang" target="_blank" rel="noopener"><img src="assets/yixuan-jiang.jpg" alt="" loading="lazy" width="96" height="96"><span>江易璇</span></a></li><li><a href="people.html#weisong-sun" target="_blank" rel="noopener"><img src="assets/weisong-sun.jpg" alt="" loading="lazy" width="96" height="96"><span>孙玮崧</span></a></li><li><a href="people.html#xiao-wang" target="_blank" rel="noopener"><img src="assets/xiao-wang.jpg" alt="" loading="lazy" width="96" height="96"><span>王肖</span></a></li><li><a href="people.html#xinyu-wang" target="_blank" rel="noopener"><img src="assets/xinyu-wang.jpg" alt="" loading="lazy" width="96" height="96"><span>王新宇</span></a></li><li><a href="people.html#kexin-zhang" target="_blank" rel="noopener"><img src="assets/kexin-zhang.jpg" alt="" loading="lazy" width="96" height="96"><span>张可心</span></a></li><li><a href="people.html#ziyun-zhou" target="_blank" rel="noopener"><img src="assets/ziyun-zhou.jpg" alt="" loading="lazy" width="96" height="96"><span>周子筠</span></a></li></ul></div>
+      <div class="home-people-actions" hidden><button type="button" aria-controls="home-people-track" aria-label="向左滑动成员列表">←</button><button type="button" aria-controls="home-people-track" aria-label="向右滑动成员列表">→</button></div>
     </section>
     </div>
     </div>
