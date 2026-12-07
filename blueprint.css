@@ -374,6 +374,8 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   .member-carousel button, .people-page #team .member-photo { transition: none; }
 }
 .footer-info address { font-style: normal; }
+.footer-map-links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; }
+.site-footer .footer-map-links a { text-decoration: underline; }
 .resource-guide fieldset {
   margin: 0;
   padding: var(--space-1) var(--space-2);
