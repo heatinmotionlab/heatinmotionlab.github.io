@@ -10,8 +10,8 @@ function updateResults() {
   let count = 0;
   for (const paper of papers) {
     const matchesKeyword = paper.textContent.toLowerCase().includes(keyword);
-    const matchesYear = !year.value || paper.dataset.year === year.value;
-    const matchesTheme = !theme.value || paper.dataset.theme === theme.value;
+    const matchesYear = !year?.value || paper.dataset.year === year.value;
+    const matchesTheme = !theme?.value || paper.dataset.theme === theme.value;
     paper.hidden = !(matchesKeyword && matchesYear && matchesTheme);
     if (!paper.hidden) count += 1;
   }
@@ -19,7 +19,7 @@ function updateResults() {
 }
 
 const initialTheme = new URLSearchParams(location.search).get("theme");
-if ([...theme.options].some(option => option.value === initialTheme)) {
+if ([...(theme?.options ?? [])].some(option => option.value === initialTheme)) {
   theme.value = initialTheme;
 }
 filters.addEventListener("input", updateResults);

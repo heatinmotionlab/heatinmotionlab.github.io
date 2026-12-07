@@ -265,3 +265,21 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 .social-codes img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 
 .journey-video { display: block; width: 100%; margin-block: var(--space-2); border-radius: var(--radius); }
+
+.research-index li { display: block; padding-block: 0; }
+.research-index summary {
+  min-height: var(--control-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-1);
+  cursor: pointer;
+  font-weight: 700;
+}
+.research-index summary::-webkit-details-marker { display: none; }
+.research-index summary::after { content: "+"; color: var(--primary); font: 1.25rem var(--mono); }
+.research-index details[open] summary::after { content: "−"; }
+.research-index summary:hover, .research-index details[open] summary { color: var(--primary); }
+.topic-description { padding-bottom: var(--space-2); }
+.home-filter { max-width: 32rem; }
