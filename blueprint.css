@@ -17,6 +17,8 @@
   color-scheme: dark;
 }
 .journal-home { --header-ground: var(--surface); }
+.hero, .section { border-bottom: 0; }
+.footer-info { border-top: 0; }
 .cover-grid-lines { display: none; }
 .cover-face {
   background: linear-gradient(145deg, #18568a80, #103865a3);
@@ -48,9 +50,6 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .site-footer a, .site-footer h2, .footer-brand strong, .footer-disclosure summary { color: var(--ink-white); }
 .home-gallery .paper p, .home-gallery .meta, .home-gallery .home-digest time,
 .site-footer time, .site-footer cite, .footer-positions span { color: var(--ink-muted); }
-.home-gallery .section, .footer-info {
-  border-color: transparent;
-}
 .home-gallery .research-index details[open] summary { border-bottom-color: #f4f5ee80; }
 .home-gallery .research-index summary::after { color: var(--ink-white); }
 .blueprint-cover {
