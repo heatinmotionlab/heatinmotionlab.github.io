@@ -11,7 +11,7 @@ function updateResults() {
   for (const paper of papers) {
     const matchesKeyword = paper.textContent.toLowerCase().includes(keyword);
     const matchesYear = !year?.value || paper.dataset.year === year.value;
-    const matchesTheme = !theme?.value || paper.dataset.theme === theme.value;
+    const matchesTheme = !theme?.value || (paper.dataset.themes ?? paper.dataset.theme).split(" ").includes(theme.value);
     paper.hidden = !(matchesKeyword && matchesYear && matchesTheme);
     if (!paper.hidden) count += 1;
   }
