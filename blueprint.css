@@ -229,7 +229,7 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   background: #183f6b;
   box-shadow: 0 8px 30px #071f3a66;
 }
-.research-book { width: min(100% - 32px, 48rem); margin-bottom: var(--space-4); }
+.research-book { width: min(100% - 32px, 38rem); margin-bottom: var(--space-4); }
 .research-book.is-ready .research-spread { animation: research-turn 330ms ease-out both; }
 .research-book[data-direction="previous"] { --turn-offset: -8px; }
 @keyframes research-turn {
@@ -254,7 +254,7 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 }
 .research-preview--below { border-radius: 6px 6px 12px 12px; }
 .research-preview:hover { background: #285d90; color: var(--ink); }
-.research-leaf { min-width: 0; padding: clamp(16px, 4vw, 40px); }
+.research-leaf { min-width: 0; padding: clamp(16px, 4vw, 24px); }
 .research-leaf--cover {
   display: grid;
   align-content: center;
@@ -270,10 +270,12 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .research-leaf--text {
   display: grid;
   align-content: center;
+  text-align: center;
   border-top: 1px solid #cbe7ff50;
   background: linear-gradient(180deg, #09254b55, transparent 24px);
 }
-.research-leaf--text > a { justify-self: start; }
+.research-leaf--text > a { justify-self: center; }
+.research-leaf--text > ul { padding-inline-start: 0; list-style-position: inside; }
 .research-book-controls { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
 .research-book-controls button {
   padding-inline: var(--space-2);
