@@ -179,7 +179,13 @@ body:not(.journal-home) .header-inner { padding-block: var(--space-1); }
 .footer-logo .brand-name { font-weight: 700; line-height: 1.35; }
 .footer-logo .brand-name span { display: block; }
 @media (min-width: 49.01rem) {
-  .site-footer .footer-info { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .site-footer .footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: var(--space-3);
+  }
+  .footer-info > * { min-width: 0; max-width: 26%; }
 }
 .cover-grid-lines { display: none; }
 .cover-face {
