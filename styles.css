@@ -237,26 +237,4 @@ a.cover-pane:focus-visible { outline-color: var(--ink); }
 .social-codes a { display: block; min-height: var(--control-height); }
 .social-codes img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 
-.journey-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: var(--space-3); margin-block: var(--space-2); align-items: start; }
-.journey-steps details { border-bottom: 1px solid var(--line); }
-.journey-steps summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-1); padding: var(--space-1) var(--space-2); min-height: var(--control-height); cursor: pointer; }
-.journey-steps summary:hover, .journey-steps details[open] summary { background: #e9e8db; }
-.journey-date { text-align: end; font: .875rem var(--mono); font-variant-numeric: tabular-nums; }
-.journey-entry { padding: var(--space-2); }
-.journey-entry p { margin: 0; }
-.journey-map { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: #f0efe5; padding: var(--space-2); }
-.journey-map svg { display: block; width: 100%; }
-.journey-map path { fill: none; stroke-width: 2.5; }
-.route-base { stroke: #a0a78a; stroke-dasharray: 1 1; }
-.route-active { stroke: var(--primary); stroke-dasharray: var(--route-progress, 0) 100; transition: stroke-dasharray 550ms ease; }
-.journey-map circle { fill: var(--surface); stroke: var(--primary); stroke-width: 2; }
-.journey-map circle.current { fill: var(--primary); }
-.journey-map text { fill: var(--ink); font-size: 14px; }
-.journey-map figcaption { color: var(--muted); font-size: .875rem; }
-@media (max-width: 44rem) {
-  .journey-layout { grid-template-columns: minmax(0, 1fr); }
-  .journey-map { grid-row: 1; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .route-active { transition: none; }
-}
+.journey-video { display: block; width: 100%; margin-block: var(--space-2); border-radius: var(--radius); }
