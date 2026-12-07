@@ -368,7 +368,8 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   gap: var(--space-2);
   margin-top: var(--space-3);
 }
-.resource-guide .guide-actions button {
+.resource-guide .guide-actions button,
+.guide-result button[data-change] {
   min-height: var(--control-height);
   padding: var(--space-1) var(--space-3);
   border: 1px solid #cbe7ff9c;
@@ -379,11 +380,14 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .resource-guide button[type=submit]:hover {
   background: linear-gradient(145deg, #74b6ee85, #427bb544);
 }
-.resource-guide button[data-back] {
+.guide-result button[data-change] { margin-top: var(--space-2); }
+.resource-guide button[data-back], .guide-result button[data-change] {
   background: linear-gradient(145deg, #74b6ee3d, #427bb51f);
   border-color: #cbe7ff70;
 }
-.resource-guide button[data-back]:hover { background: linear-gradient(145deg, #74b6ee66, #427bb52b); }
+.resource-guide button[data-back]:hover, .guide-result button[data-change]:hover {
+  background: linear-gradient(145deg, #74b6ee66, #427bb52b);
+}
 .resources-page main {
   width: min(70rem, calc(100% - 32px));
   margin: var(--space-2) auto var(--space-4);
