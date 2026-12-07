@@ -142,6 +142,7 @@ body:not(.journal-home) .header-inner { padding-block: var(--space-1); }
   isolation: isolate;
   border: 0;
   background: none;
+  box-shadow: none;
 }
 .site-header nav a::before {
   content: "";
@@ -151,9 +152,17 @@ body:not(.journal-home) .header-inner { padding-block: var(--space-1); }
   border: 1px solid #f4f5ee66;
   border-radius: 6px;
 }
-.site-header nav :is(a:hover, [aria-current])::before {
+.site-header nav a:hover::before {
   border-color: #f4f5eec2;
   background: #87c4ff26;
+}
+.site-header nav a[aria-current] {
+  color: #12335a;
+  font-weight: 700;
+}
+.site-header nav a[aria-current]::before {
+  border-color: transparent;
+  background: #b6d9fa;
 }
 @media (min-width: 54rem) {
   .site-header nav a::before { transform: skewX(-10deg); }
