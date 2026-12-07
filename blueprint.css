@@ -462,6 +462,7 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .site-footer .footer-social a[href$="xiaohongshu-qr.png"] { background: #d92042; }
 .site-footer .footer-social img { filter: brightness(0) invert(1); }
 .site-footer .footer-social h2 a { display: inline; }
+.site-footer .footer-column-action { text-align: start; }
 .social-codes a {
   position: relative;
   aspect-ratio: 1;
