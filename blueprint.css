@@ -155,6 +155,35 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   border-color: #cbe7ff70;
 }
 .resource-guide button[data-back]:hover { background: linear-gradient(145deg, #74b6ee66, #427bb52b); }
+.resources-page main {
+  width: min(70rem, calc(100% - 32px));
+  margin: var(--space-2) auto var(--space-4);
+}
+.resources-page main > :is(.hero, .section) {
+  width: 100%;
+  margin: 0 0 var(--space-2);
+  padding: var(--space-3) clamp(16px, 4vw, 40px);
+  border-radius: 24px;
+  background: #184675;
+}
+.resources-page main > .hero {
+  padding-block: var(--space-4);
+  text-align: center;
+  background: linear-gradient(145deg, #2f6596, #1e4f80);
+}
+.resources-page .hero .wrap { width: 100%; }
+.resources-page .hero .intro { margin-inline: auto; }
+.resources-page .hero .links { justify-content: center; margin-top: var(--space-2); gap: var(--space-1); }
+.resources-page .hero .links a {
+  padding-inline: var(--space-2);
+  border-radius: 999px;
+  background: #0d315d5c;
+  text-decoration: none;
+}
+.resources-page .hero .links a:hover { background: #0d315d9c; }
+.resources-page main > .section:nth-of-type(even) { background: #215381; }
+.resources-page main > #resource-guide { background: linear-gradient(140deg, #285d90, #204c7c); }
+.resources-page main > [aria-labelledby="resource-overview"] { background: #1b4979; }
 .tiles li, .filters input, .filters select, .people-profile,
 .resource-guide button, .guide-result button, .blueprint-cover {
   box-shadow: var(--glass-highlight);
