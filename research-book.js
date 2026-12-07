@@ -19,10 +19,13 @@ const previewBelow = makePreview('research-preview--below', 1);
 researchBook.prepend(previewAbove);
 controls.before(previewBelow);
 
-function updatePreview(button, topic, arrow) {
+function updatePreview(button, topic, direction) {
   button.hidden = !topic;
   if (!topic) return;
-  button.textContent = `${arrow}  ${topic.querySelector('h2').textContent}`;
+  const arrow = document.createElement('span');
+  arrow.className = `chevron chevron--${direction}`;
+  arrow.setAttribute('aria-hidden', 'true');
+  button.replaceChildren(arrow, topic.querySelector('h2').textContent, arrow.cloneNode());
 }
 
 function showTopic(index, updateAddress = false) {
@@ -34,8 +37,8 @@ function showTopic(index, updateAddress = false) {
   previous.disabled = index === 0;
   next.disabled = index === topics.length - 1;
   page.textContent = `${index + 1} / ${topics.length}`;
-  updatePreview(previewAbove, topics[index - 1], '↑');
-  updatePreview(previewBelow, topics[index + 1], '↓');
+  updatePreview(previewAbove, topics[index - 1], 'up');
+  updatePreview(previewBelow, topics[index + 1], 'down');
   if (updateAddress) history.replaceState(null, '', `#${topics[index].id}`);
 }
 
