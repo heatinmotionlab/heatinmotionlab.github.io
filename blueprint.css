@@ -61,6 +61,7 @@ h3 { font-size: 1.05rem; }
 .journal-home .home-editorial { width: min(64rem, calc(100% - 32px)); }
 .journal-home .home-editorial .section-head { margin-bottom: var(--space-2); }
 .journal-home .research-index .gallery-cover { aspect-ratio: 4 / 3; }
+.journal-home .home-digest .paper img.gallery-cover { object-fit: contain; background: #fff; }
 .journal-home .home-digest aside .gallery-cover { aspect-ratio: 3 / 1; }
 .home-gallery .resource-logo-collage {
   display: flex;
