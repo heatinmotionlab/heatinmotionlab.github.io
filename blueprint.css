@@ -29,11 +29,19 @@
 }
 a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, #103865a3); }
 .research-page main > .section {
-  background: linear-gradient(145deg, rgb(100 169 230 / 30%), rgb(68 125 187 / 12%));
-  border: 1px solid #cbe7ff70;
+  --topic-tint: #5ea9e25c;
+  margin-block: var(--space-3);
+  padding: var(--space-3) clamp(16px, 4vw, 32px);
+  background: linear-gradient(125deg, var(--topic-tint), #447dbb1f);
+  border: 1px solid #cbe7ff50;
   border-radius: var(--radius);
   box-shadow: var(--glass-highlight), 0 4px 16px #071f3a38;
 }
+.research-page #mobility { --topic-tint: #447bd573; }
+.research-page #health { --topic-tint: #799bed59; }
+.research-page #adaptation { --topic-tint: #48aac060; }
+.research-page #equity { --topic-tint: #6280cc66; }
+.research-page #ongoing-projects { --topic-tint: #467f9d80; }
 .skip, .tiles li { background: var(--panel); }
 .filters input, .filters select { background: var(--panel); }
 .filters select option { background: var(--blueprint-panel); }
