@@ -204,10 +204,10 @@ a.cover-pane {
   justify-content: space-between;
   gap: var(--space-1);
   text-decoration: none;
-  transition: background 160ms ease;
+  transition: background 160ms ease, transform 180ms ease;
 }
 a.cover-pane:hover { background: var(--cover-mat); }
-a.cover-pane:focus-visible { outline-color: var(--ink); }
+a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 .cover-pane span { font-family: var(--mono); font-size: .875rem; color: var(--route, var(--primary)); }
 .cover-pane strong { font-size: clamp(1rem, 2.25vw, 1.75rem); }
 .cover-research { grid-area: 2 / 3; }
@@ -225,6 +225,24 @@ a.cover-pane:focus-visible { outline-color: var(--ink); }
   .cover-research { grid-area: 2 / 2; }
   .cover-papers { grid-area: 3 / 1; }
   .cover-people { grid-area: 4 / 2; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cover-photo { transition: object-position 280ms ease-out; }
+  .photo-grid:has(a.cover-pane:is(:hover, :focus-visible)) .cover-photo { object-position: center 54%; }
+  a.cover-pane:is(:hover, :focus-visible) { transform: translateY(-2px); }
+  a.cover-pane:active { transform: translateY(1px); }
+  .cover-pane strong::after {
+    content: "";
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin-top: var(--space-1);
+    background: var(--route, var(--primary));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease-out;
+  }
+  a.cover-pane:is(:hover, :focus-visible) strong::after { transform: scaleX(1); }
 }
 @media (prefers-reduced-motion: reduce) {
   a.cover-pane { transition: none; }
