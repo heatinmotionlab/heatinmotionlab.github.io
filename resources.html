@@ -25,7 +25,8 @@
   <div class="hero"><div class="wrap">
     <p class="eyebrow" lang="en">Open Data</p>
     <h1>数据资源</h1>
-    <p class="intro">用于城市热环境研究的公开数据、官方下载入口和操作步骤。</p>
+    <p class="intro">城市热环境研究常用的遥感影像、模拟工具和 GIS 数据。</p>
+    <ul class="links"><li><a href="#landsat">卫星遥感</a></li><li><a href="#simulation">微气候模拟</a></li><li><a href="#gis">GIS 数据</a></li></ul>
   </div></div>
   <section class="wrap section" aria-labelledby="landsat">
     <h2 id="landsat">Landsat 8/9</h2>
@@ -56,6 +57,23 @@
       <li>选择 GeoTIFF 格式并提交。任务完成后，在结果页下载影像和质量文件。</li>
     </ol>
     <p><a href="https://appeears.earthdatacloud.nasa.gov/">打开 NASA AppEEARS</a> · <a href="https://appeears.earthdatacloud.nasa.gov/help">官方操作说明</a></p>
+  </section>
+  <section class="wrap section" id="simulation">
+    <h2>微气候与热舒适工具</h2>
+    <ul class="research-index">
+      <li><details><summary>SOLWEIG</summary><div class="topic-description"><p>在 QGIS 中估算建筑与树木遮阴条件下的平均辐射温度（Tmrt）。</p><p>在 QGIS 插件管理器搜索 SOLWEIG，按文档安装兼容版本。打开处理工具箱，准备对齐的地表或建筑高度栅格、植被数据和气象驱动，先运行一个小区域的示例。</p><a href="https://umep-dev.github.io/solweig/guide/qgis-plugin/">QGIS 安装与运行说明</a></div></details></li>
+      <li><details><summary>ENVI-met</summary><div class="topic-description"><p>对街区内建筑、植被与大气的相互作用进行三维微气候模拟。</p><p>按官方 Lite 说明注册并下载安装包。先检查免费版的模型范围与许可限制，再用示例项目练习建模、配置气象条件和读取结果。</p><a href="https://help.envi-met.com/en/articles/887723-envi-met-lite-version">官方 Lite 下载与许可说明</a></div></details></li>
+      <li><details><summary>Ladybug Tools</summary><div class="topic-description"><p>在 Rhino / Grasshopper 中分析气象、日照、辐射和室外热舒适。</p><p>按官方指南选择与你的 Rhino 版本及操作系统兼容的安装方式，在 Grasshopper 中导入 EPW 气象文件。Ladybug Tools 本身开源，使用 Rhino 图形界面时还需遵守 Rhino 的许可。</p><a href="https://docs.ladybug.tools/ladybug-primer">官方安装与组件文档</a></div></details></li>
+      <li><details><summary>EPW 气象文件</summary><div class="topic-description"><p>供 Ladybug 等工具读取的逐时气象数据。</p><p>在 EPW Map 上按位置选站并下载 EPW，核对站点、覆盖年份和数据类型。如果研究某次热浪，应另找与事件日期相符的观测数据。</p><a href="https://www.ladybug.tools/epwmap/">查找 EPW 气象站</a></div></details></li>
+    </ul>
+  </section>
+  <section class="wrap section" id="gis">
+    <h2>GIS 矢量与栅格数据</h2>
+    <ul class="research-index">
+      <li><details><summary>OpenStreetMap（OSM）</summary><div class="topic-description"><p>获取道路、建筑轮廓、水体和部分兴趣点。</p><p>在 Geofabrik 按地区下载 GeoPackage 或 Shapefile（以地区页面提供的格式为准），解压后在 QGIS 中加载并裁剪。需要更多原始标签时使用 .osm.pbf。单个街区可用 QuickOSM，按 building、highway 等标签查询并导出 GeoPackage。发布地图时标注 OpenStreetMap contributors，建筑高度缺失时另找数据补充。</p><a href="https://download.geofabrik.de/">下载地区数据</a> · <a href="https://plugins.qgis.org/plugins/QuickOSM/">安装 QuickOSM</a> · <a href="https://www.openstreetmap.org/copyright">OSM 署名与许可</a></div></details></li>
+      <li><details><summary>Copernicus DEM GLO-30</summary><div class="topic-description"><p>约 30 米数字表面模型，适合区域高程背景。</p><p>从 Copernicus DEM 官方集合页进入下载，选 GLO-30 和覆盖研究区的瓦片，再在 QGIS 中拼接、裁剪。它包含建筑与植被等地表高度，使用前确认是否需要裸地高程。</p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">访问官方高程数据</a></div></details></li>
+      <li><details><summary>ESA WorldCover</summary><div class="topic-description"><p>约 10 米全球土地覆盖分类，可用于提取建成区、树木、水体等类别。</p><p>在 WorldCover 数据页进入查看器，在 Download 中定位或绘制研究区，下载覆盖范围的 GeoTIFF 瓦片。使用类别编码前查看对应年份的图例。</p><a href="https://esa-worldcover.org/en/data-access">访问官方土地覆盖数据</a></div></details></li>
+    </ul>
   </section>
   </main>
   <footer class="wrap footer"><span lang="en">Heat in Motion Lab</span><a href="about.html#contact">联系课题组</a></footer>
