@@ -6,8 +6,6 @@
   --ink-rule: repeating-linear-gradient(90deg, #f4f5ee98 0 7px, #f4f5ee64 7px 10px, #f4f5ee28 10px 13px, #f4f5eea0 13px 21px);
   color: var(--ink-white);
   background-color: var(--blueprint);
-  background-image: linear-gradient(#f4f5ee0d 1px, transparent 1px), linear-gradient(90deg, #f4f5ee0d 1px, transparent 1px);
-  background-size: 24px 24px;
 }
 .home-gallery a, .home-gallery .eyebrow, .home-gallery .research-index summary,
 .site-footer a, .site-footer h2, .footer-brand strong, .footer-disclosure summary { color: var(--ink-white); }
@@ -22,8 +20,6 @@
 .blueprint-cover {
   color: var(--ink-white);
   background-color: var(--blueprint-panel);
-  background-image: linear-gradient(#f4f5ee15 1px, transparent 1px), linear-gradient(90deg, #f4f5ee15 1px, transparent 1px);
-  background-size: 12px 12px;
   border: 1px solid #f4f5ee80;
 }
 .blueprint-cover svg { width: min(52%, 72px); height: auto; }
