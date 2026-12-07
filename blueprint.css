@@ -440,13 +440,14 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   background-color: var(--blueprint);
 }
 .site-footer { background-color: #0b2649; }
-.site-footer .footer-social a {
+.site-footer .footer-social li a {
   border-radius: 12px;
   box-shadow: var(--glass-highlight);
 }
 .site-footer .footer-social a[href$="wechat-qr.jpg"] { background: #078842; }
 .site-footer .footer-social a[href$="xiaohongshu-qr.png"] { background: #d92042; }
 .site-footer .footer-social img { filter: brightness(0) invert(1); }
+.site-footer .footer-social h2 a { display: inline; }
 .home-gallery a, .home-gallery .eyebrow, .home-gallery .research-index summary,
 .site-footer a, .site-footer h2, .footer-brand strong, .footer-disclosure summary { color: var(--ink-white); }
 .home-gallery .paper p, .home-gallery .meta, .home-gallery .home-digest time,
