@@ -125,6 +125,9 @@ h3 { font-size: 1.05rem; }
 }
 .site-header {
   margin-top: var(--space-2);
+  border-radius: var(--radius);
+}
+.journal-home .site-header {
   border-bottom: 0;
   border-radius: var(--radius) var(--radius) 0 0;
 }
