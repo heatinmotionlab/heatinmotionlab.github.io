@@ -84,7 +84,25 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 }
 .member-interests strong { display: block; color: var(--ink); }
 .footer-info address { font-style: normal; }
-.resource-guide button[type=submit] { background: rgb(81 153 220 / 36%); }
+.resource-guide fieldset {
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid #f4f5eeb3;
+  border-radius: var(--radius);
+}
+.resource-guide legend { padding-inline: var(--space-1); }
+.resource-guide .guide-actions { margin-top: var(--space-3); }
+.resource-guide button[type=submit] {
+  min-height: var(--control-height);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid #cbe7ff9c;
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, #74b6ee66, #427bb52b);
+  color: var(--ink);
+}
+.resource-guide button[type=submit]:hover {
+  background: linear-gradient(145deg, #74b6ee85, #427bb544);
+}
 .tiles li, .filters input, .filters select, .people-profile,
 .resource-guide button, .guide-result button, .blueprint-cover {
   box-shadow: var(--glass-highlight);
