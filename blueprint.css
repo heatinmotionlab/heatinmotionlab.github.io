@@ -26,6 +26,12 @@
   text-shadow: 0 1px 3px #071f3a, 0 0 10px #071f3ab3;
 }
 a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, #103865a3); }
+.research-page main > .section {
+  background: linear-gradient(145deg, rgb(100 169 230 / 30%), rgb(68 125 187 / 12%));
+  border: 1px solid #cbe7ff70;
+  border-radius: var(--radius);
+  box-shadow: var(--glass-highlight), 0 4px 16px #071f3a38;
+}
 .skip, .tiles li { background: var(--panel); }
 .filters input, .filters select { background: var(--panel); }
 .filters select option { background: var(--blueprint-panel); }
