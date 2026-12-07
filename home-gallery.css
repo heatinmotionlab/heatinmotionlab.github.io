@@ -43,11 +43,6 @@
   font: 700 clamp(1.125rem, 4vw, 3rem) var(--mono);
 }
 .home-gallery .research-index .gallery-cover { grid-column: 1 / -1; }
-.gallery-topic-0, .gallery-paper-1 { background: #5d3742; }
-.gallery-topic-1, .gallery-data { background: #254744; }
-.gallery-topic-2 { background: #4b404e; }
-.gallery-topic-3 { background: #4b4936; }
-.gallery-topic-4, .gallery-paper-2 { background: #413852; }
 .home-gallery .paper { display: flex; flex-direction: column; }
 .home-gallery .paper .meta { order: 1; margin-block: 8px; }
 .home-gallery .paper p { order: 2; }
