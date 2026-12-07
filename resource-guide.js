@@ -156,6 +156,56 @@ const plans = {
     ]
   ]
 };
+const english = document.documentElement.lang === "en";
+const englishTitles = {
+  "comfort": "Street shade and outdoor thermal comfort",
+  "temperature": "Urban surface temperature and heatwaves",
+  "exposure": "Population heat exposure and mobility",
+  "vision": "Street imagery and video analysis",
+  "hazards": "Flooding and compound hazards"
+};
+const englishLinks = {
+  "gis": [
+    "Download buildings, terrain and land cover",
+    "Join or align GIS layers for the analysis"
+  ],
+  "weather": [
+    "Find weather observations and heat products",
+    "Validate inputs against observations"
+  ],
+  "thermal-metrics": [
+    "Find MRT and UTCI data",
+    "Choose or calculate thermal comfort metrics"
+  ],
+  "simulation": [
+    "Get microclimate models",
+    "Compare SOLWEIG, ENVI-met and Ladybug"
+  ],
+  "landsat": [
+    "Download Landsat surface temperature",
+    "Check quality bands and cloud masks"
+  ],
+  "modis": [
+    "Download daily MODIS surface temperature",
+    "Compare daily surface temperature"
+  ],
+  "population": [
+    "Find census and gridded population data",
+    "Choose an exposure denominator"
+  ],
+  "mobility": [
+    "Find passenger, mobile-network and cycling data",
+    "Choose or validate aggregate mobility measures"
+  ],
+  "street-vision": [
+    "Find imagery, licences and labelled data",
+    "Choose segmentation, detection or tracking"
+  ],
+  "hazards-health": [
+    "Find rainfall and air-quality datasets",
+    "Define the event window and variable definitions"
+  ]
+};
 const guide = document.querySelector("#resource-guide");
 const form = guide.querySelector("form");
 const fields = [...form.querySelectorAll("fieldset")];
@@ -174,7 +224,7 @@ function showStep(index, focus = true) {
     field.disabled = field.hidden;
   });
   back.hidden = step === 0;
-  form.querySelector("[type=submit]").textContent = step === 0 ? "继续" : "查看推荐资源";
+  form.querySelector("[type=submit]").textContent = step === 0 ? (english ? "Continue" : "继续") : (english ? "Show recommendations" : "查看推荐资源");
   if (focus) (fields[step].querySelector(":checked") ?? fields[step].querySelector("input")).focus();
 }
 
@@ -187,12 +237,12 @@ form.addEventListener("submit", event => {
   const task = form.querySelector("[name=task]:checked").value;
   const stage = form.querySelector("[name=stage]:checked").value;
   const [heading, ...links] = plans[task][stage === "data" ? 0 : 1];
-  title.textContent = heading;
+  title.textContent = english ? englishTitles[task] : heading;
   list.replaceChildren(...links.map(([id, label]) => {
     const item = document.createElement("li");
     const link = document.createElement("a");
     link.href = "#" + id;
-    link.textContent = label;
+    link.textContent = english ? englishLinks[id][stage === "data" ? 0 : 1] : label;
     item.append(link);
     return item;
   }));

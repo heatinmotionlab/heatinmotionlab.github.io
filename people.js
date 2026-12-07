@@ -7,6 +7,6 @@ filter.addEventListener("change", () => {
     member.hidden = Boolean(filter.value) && !member.dataset.topics.split(" ").includes(filter.value);
     if (!member.hidden) count += 1;
   }
-  status.textContent = "显示 " + count + " 位成员";
+  status.textContent = document.documentElement.lang === "en" ? "Showing " + count + " members" : "显示 " + count + " 位成员";
 });
 filter.closest("label").hidden = false;

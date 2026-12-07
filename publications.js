@@ -1,4 +1,5 @@
-﻿const filters = document.querySelector("#filters");
+﻿const english = document.documentElement.lang === "en";
+const filters = document.querySelector("#filters");
 const papers = [...document.querySelectorAll(".paper")];
 const status = document.querySelector("#result-count");
 const query = filters.elements.namedItem("q");
@@ -15,7 +16,7 @@ function updateResults() {
     paper.hidden = !(matchesKeyword && matchesYear && matchesTheme);
     if (!paper.hidden) count += 1;
   }
-  status.textContent = count ? `显示 ${count} / ${papers.length} 篇论文` : "没有符合条件的论文。";
+  status.textContent = english ? (count ? "Showing " + count + " of " + papers.length + " papers" : "No matching papers.") : count ? `显示 ${count} / ${papers.length} 篇论文` : "没有符合条件的论文。";
 }
 
 const initialTheme = new URLSearchParams(location.search).get("theme");
