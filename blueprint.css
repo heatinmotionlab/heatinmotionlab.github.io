@@ -46,7 +46,11 @@ h3 { font-size: 1.05rem; }
 .journal-home .cover-research { grid-area: 2 / 1 / 3 / 3; }
 .journal-home .cover-papers { grid-area: 2 / 3 / 3 / 5; }
 .journal-home .cover-people { grid-area: 2 / 5 / 3 / 7; }
-.journal-home .cover-pane { background: #194877 url("assets/lab-meeting-table.jpg") center / cover; }
+.journal-home .cover-pane { background: #194877 var(--cover-image) center / cover; }
+.journal-home .cover-title { --cover-image: url("assets/lab-meeting.jpg"); }
+.journal-home .cover-research { --cover-image: url("assets/lab-meeting-presentation.jpg"); }
+.journal-home .cover-papers { --cover-image: url("assets/research-cycling-heat.webp"); }
+.journal-home .cover-people { --cover-image: url("assets/lab-meeting-team.jpg"); }
 .journal-home .cover-pane .cover-face {
   background: linear-gradient(135deg, #225688e8, #133c68f2);
   backdrop-filter: none;
@@ -57,6 +61,20 @@ h3 { font-size: 1.05rem; }
 .journal-home .home-editorial .section-head { margin-bottom: var(--space-2); }
 .journal-home .research-index .gallery-cover { aspect-ratio: 4 / 3; }
 .journal-home .home-digest aside .gallery-cover { aspect-ratio: 3 / 1; }
+.home-gallery .resource-logo-collage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 4vw, 40px);
+  min-height: 104px;
+  background: linear-gradient(135deg, #285986, #173f6d);
+  border: 1px solid var(--line);
+}
+.resource-logo-collage img { object-fit: contain; height: auto; }
+.resource-logo-collage img:nth-child(1) { width: clamp(28px, 7vw, 64px); transform: translateY(12px) rotate(-8deg); }
+.resource-logo-collage img:nth-child(2) { width: clamp(42px, 10vw, 96px); transform: translateY(-8px); }
+.resource-logo-collage img:nth-child(3) { width: clamp(26px, 6vw, 52px); transform: translateY(12px) rotate(8deg); }
+.resource-logo-credit { display: block; font-size: .75rem; margin-top: var(--space-1); }
 .home-gallery .home-people {
   grid-template-columns: minmax(0, var(--member-width)) minmax(0, 1fr);
   --member-width: clamp(80px, 24vw, 148px);
