@@ -454,3 +454,8 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 @media (max-width: 48rem) { .header-inner .language-switch { order: 1; } .header-inner::after { order: 0; } }
 html[lang="en"] .site-header nav a { overflow-wrap: normal; }
 @media (max-width: 36rem) { html[lang="en"] .site-header nav ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.site-footer h2 a { min-height: var(--control-height); text-decoration: none; color: inherit; }
+.site-footer h2 a:hover { text-decoration: underline; }
+.footer-disclosure summary { cursor: pointer; min-height: var(--control-height); padding-block: var(--space-1); color: #f7f1ec; font-weight: 600; }
+.footer-disclosure > :not(summary) { margin-inline-start: var(--space-2); }
