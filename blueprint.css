@@ -1,8 +1,27 @@
-.home-gallery, .site-footer {
+:root {
   --blueprint: #123d70;
   --blueprint-panel: #184a81;
   --ink-white: #f4f5ee;
   --ink-muted: #dce8f2;
+  --surface: var(--blueprint);
+  --panel: var(--blueprint-panel);
+  --ink: var(--ink-white);
+  --muted: var(--ink-muted);
+  --primary: var(--ink-white);
+  --orange: var(--ink-white);
+  --green: var(--ink-white);
+  --violet: var(--ink-white);
+  --teal: var(--ink-white);
+  --line: #f4f5ee55;
+  color-scheme: dark;
+}
+.journal-home { --header-ground: var(--surface); }
+.cover-grid-lines { display: none; }
+.cover-face { border: 1px solid var(--line); }
+.skip, .tiles li { background: var(--panel); }
+.filters input, .filters select { background: var(--panel); }
+.resource-guide button[type=submit] { color: var(--surface); }
+.home-gallery, .site-footer {
   color: var(--ink-white);
   background-color: var(--blueprint);
 }
