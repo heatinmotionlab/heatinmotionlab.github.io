@@ -52,13 +52,10 @@ a { color: var(--primary); text-underline-offset: .22em; }
 .header-inner {
   align-items: center;
   padding-top: var(--space-1);
-  border-bottom: 1px solid var(--line);
 }
 .header-inner::after {
   content: "";
   flex: 1 1 var(--space-3);
-  height: 1px;
-  background: var(--line);
   order: 1;
 }
 .site-header nav { order: 2; align-self: end; }
@@ -89,12 +86,6 @@ nav span { display: block; font-size: .875rem; color: var(--muted); }
   border-color: var(--line);
   border-bottom-color: var(--panel);
   box-shadow: inset 0 2px var(--primary);
-}
-.site-header nav [aria-current="page"]::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 -2px;
-  border-bottom: 2px solid var(--panel);
 }
 .hero { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: var(--space-4); }
 .eyebrow { color: var(--primary); font-family: var(--mono); margin: 0 0 var(--space-1); font-size: 1rem; font-weight: 700; }
@@ -143,7 +134,7 @@ h3 { margin: 0 0 var(--space-1); font-size: 1.15rem; line-height: 1.45; }
 @media (max-width: 28rem) {
   .site-header nav ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .site-header nav [aria-current="page"] { border-bottom-color: var(--line); }
-  .site-header nav [aria-current="page"]::after { display: none; }
+
 }
 
 /* Editorial cover and reading rhythm */
