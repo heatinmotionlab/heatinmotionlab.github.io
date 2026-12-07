@@ -14,14 +14,14 @@
 <body class="resources-page">
   <a class="skip" href="#main">跳到主要内容</a>
   <header class="site-header"><div class="wrap header-inner">
-    <a class="brand" href="index.html" target="_blank" rel="noopener"><span class="brand-mark"><img src="assets/lab-logo.png" alt="" width="48" height="48"></span><span class="brand-name">热动城市 <span lang="en">Heat in Motion Lab</span></span></a>
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/lab-logo.png" alt="" width="48" height="48"></span><span class="brand-name">热动城市 <span lang="en">Heat in Motion Lab</span></span></a>
     <nav aria-label="主导航"><ul>
-      <li><a href="index.html" target="_blank" rel="noopener">首页</a></li>
-      <li><a href="research.html" target="_blank" rel="noopener">研究方向</a></li>
-      <li><a href="publications.html" target="_blank" rel="noopener">研究成果</a></li>
-      <li><a href="people.html" target="_blank" rel="noopener">团队成员</a></li>
-      <li><a href="resources.html" aria-current="page" target="_blank" rel="noopener">数据资源</a></li>
-      <li><a href="about.html" target="_blank" rel="noopener">关于我们</a></li>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="research.html">研究方向</a></li>
+      <li><a href="publications.html">研究成果</a></li>
+      <li><a href="people.html">团队成员</a></li>
+      <li><a href="resources.html" aria-current="page">数据资源</a></li>
+      <li><a href="about.html">关于我们</a></li>
     </ul></nav>
     <a class="language-switch" href="en/resources.html" lang="en" hreflang="en">English</a>
   </div></header>
@@ -71,7 +71,7 @@
       <li>在 Data Sets 中选择 Landsat Collection 2 Level-2 → Landsat 8–9 OLI/TIRS。只用 Landsat 8 时，在结果中选择产品 ID 以 <code>LC08</code> 开头的影像。</li>
       <li>预览影像，确认研究区内的云量，再从 Download Options 下载整景或所需文件。分析地表温度时保留 <code>ST_B10</code>、<code>QA_PIXEL</code> 和元数据。</li>
     </ol>
-    <p><a href="https://earthexplorer.usgs.gov/" target="_blank" rel="noopener">打开 EarthExplorer</a> · <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature" target="_blank" rel="noopener">USGS 地表温度产品说明</a></p>
+    <p><a href="https://earthexplorer.usgs.gov/">打开 EarthExplorer</a> · <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS 地表温度产品说明</a></p>
   </section>
   <section class="wrap section" aria-labelledby="sentinel">
     <h2 id="sentinel">Sentinel-2 L2A</h2>
@@ -81,7 +81,7 @@
       <li>选择 Sentinel-2 L2A，筛选云量并预览影像。</li>
       <li>在搜索结果中下载原始产品。只需部分波段或范围时，可使用影像下载面板的 Analytical 选项导出 GeoTIFF。</li>
     </ol>
-    <p><a href="https://browser.dataspace.copernicus.eu/" target="_blank" rel="noopener">打开 Copernicus Browser</a> · <a href="https://documentation.dataspace.copernicus.eu/Applications/Browser.html" target="_blank" rel="noopener">官方操作说明</a></p>
+    <p><a href="https://browser.dataspace.copernicus.eu/">打开 Copernicus Browser</a> · <a href="https://documentation.dataspace.copernicus.eu/Applications/Browser.html">官方操作说明</a></p>
   </section>
   <section class="wrap section" aria-labelledby="modis">
     <h2 id="modis">MODIS 地表温度</h2>
@@ -91,7 +91,7 @@
       <li>上传或绘制研究区，设置日期，选择 <code>MOD11A1.061</code> 的日间或夜间地表温度及对应的质量控制图层。</li>
       <li>选择 GeoTIFF 格式并提交。任务完成后，在结果页下载影像和质量文件。</li>
     </ol>
-    <p><a href="https://appeears.earthdatacloud.nasa.gov/" target="_blank" rel="noopener">打开 NASA AppEEARS</a> · <a href="https://appeears.earthdatacloud.nasa.gov/help" target="_blank" rel="noopener">官方操作说明</a></p>
+    <p><a href="https://appeears.earthdatacloud.nasa.gov/">打开 NASA AppEEARS</a> · <a href="https://appeears.earthdatacloud.nasa.gov/help">官方操作说明</a></p>
   </section>
   <section class="wrap section" id="simulation">
     <h2>微气候与热舒适工具</h2>
@@ -104,68 +104,68 @@
         <p>用 CDSM 表达树冠遮阴，按场景增加树干区高度 TDSM、裸地 DEM、土地覆盖和地表材料。统一所有栅格的坐标系、像元大小、网格原点与范围，并核对离地高度与绝对高程的定义。</p>
         <h3>运行与输出</h3>
         <p>QGIS 中先用 Prepare Surface Data 计算墙高、墙朝向和天空可视因子，再加载气象数据运行。按需输出平均辐射温度 Tmrt、日照与阴影、UTCI、PET 及短波和长波辐射。多时次可统计日夜均值、遮阴时长和超阈值小时数。先用一个街区和少量时次跑通，保存版本和运行参数。</p>
-        <a href="https://github.com/UMEP-dev/solweig#inputs-and-outputs" target="_blank" rel="noopener">GitHub 输入与输出</a> · <a href="https://umep-dev.github.io/solweig/guide/qgis-plugin/" target="_blank" rel="noopener">QGIS 工作流程</a> · <a href="#weather">气象数据来源</a>
+        <a href="https://github.com/UMEP-dev/solweig#inputs-and-outputs">GitHub 输入与输出</a> · <a href="https://umep-dev.github.io/solweig/guide/qgis-plugin/">QGIS 工作流程</a> · <a href="#weather">气象数据来源</a>
       </div></details></li>
-      <li><details><summary>ENVI-met</summary><div class="topic-description"><p>对街区内建筑、植被与大气的相互作用进行三维微气候模拟。</p><p>按官方 Lite 说明注册并下载安装包。先检查免费版的模型范围与许可限制，再用示例项目练习建模、配置气象条件和读取结果。</p><a href="https://help.envi-met.com/en/articles/887723-envi-met-lite-version" target="_blank" rel="noopener">官方 Lite 下载与许可说明</a></div></details></li>
-      <li><details><summary>Ladybug Tools</summary><div class="topic-description"><p>在 Rhino / Grasshopper 中分析气象、日照、辐射和室外热舒适。</p><p>按官方指南选择与你的 Rhino 版本及操作系统兼容的安装方式，在 Grasshopper 中导入 EPW 气象文件。Ladybug Tools 本身开源，使用 Rhino 图形界面时还需遵守 Rhino 的许可。</p><a href="https://docs.ladybug.tools/ladybug-primer" target="_blank" rel="noopener">官方安装与组件文档</a></div></details></li>
-      <li><details><summary>EPW 气象文件</summary><div class="topic-description"><p>供 Ladybug 等工具读取的逐时气象数据。</p><p>在 EPW Map 上按位置选站并下载 EPW，核对站点、覆盖年份和数据类型。如果研究某次热浪，应另找与事件日期相符的观测数据。</p><a href="https://www.ladybug.tools/epwmap/" target="_blank" rel="noopener">查找 EPW 气象站</a></div></details></li>
+      <li><details><summary>ENVI-met</summary><div class="topic-description"><p>对街区内建筑、植被与大气的相互作用进行三维微气候模拟。</p><p>按官方 Lite 说明注册并下载安装包。先检查免费版的模型范围与许可限制，再用示例项目练习建模、配置气象条件和读取结果。</p><a href="https://help.envi-met.com/en/articles/887723-envi-met-lite-version">官方 Lite 下载与许可说明</a></div></details></li>
+      <li><details><summary>Ladybug Tools</summary><div class="topic-description"><p>在 Rhino / Grasshopper 中分析气象、日照、辐射和室外热舒适。</p><p>按官方指南选择与你的 Rhino 版本及操作系统兼容的安装方式，在 Grasshopper 中导入 EPW 气象文件。Ladybug Tools 本身开源，使用 Rhino 图形界面时还需遵守 Rhino 的许可。</p><a href="https://docs.ladybug.tools/ladybug-primer">官方安装与组件文档</a></div></details></li>
+      <li><details><summary>EPW 气象文件</summary><div class="topic-description"><p>供 Ladybug 等工具读取的逐时气象数据。</p><p>在 EPW Map 上按位置选站并下载 EPW，核对站点、覆盖年份和数据类型。如果研究某次热浪，应另找与事件日期相符的观测数据。</p><a href="https://www.ladybug.tools/epwmap/">查找 EPW 气象站</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="gis">
     <h2>GIS 矢量与栅格数据</h2>
     <ul class="research-index">
-      <li><details><summary>OpenStreetMap（OSM）</summary><div class="topic-description"><p>获取道路、建筑轮廓、水体和部分兴趣点。</p><p>在 Geofabrik 按地区下载 GeoPackage 或 Shapefile（以地区页面提供的格式为准），解压后在 QGIS 中加载并裁剪。需要更多原始标签时使用 .osm.pbf。单个街区可用 QuickOSM，按 building、highway 等标签查询并导出 GeoPackage。发布地图时标注 OpenStreetMap contributors，建筑高度缺失时另找数据补充。</p><a href="https://download.geofabrik.de/" target="_blank" rel="noopener">下载地区数据</a> · <a href="https://plugins.qgis.org/plugins/QuickOSM/" target="_blank" rel="noopener">安装 QuickOSM</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OSM 署名与许可</a></div></details></li>
-      <li><details><summary>Copernicus DEM GLO-30</summary><div class="topic-description"><p>约 30 米数字表面模型，适合区域高程背景。</p><p>从 Copernicus DEM 官方集合页进入下载，选 GLO-30 和覆盖研究区的瓦片，再在 QGIS 中拼接、裁剪。它包含建筑与植被等地表高度，使用前确认是否需要裸地高程。</p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" target="_blank" rel="noopener">访问官方高程数据</a></div></details></li>
-      <li><details><summary>ESA WorldCover</summary><div class="topic-description"><p>约 10 米全球土地覆盖分类，可用于提取建成区、树木、水体等类别。</p><p>在 WorldCover 数据页进入查看器，在 Download 中定位或绘制研究区，下载覆盖范围的 GeoTIFF 瓦片。使用类别编码前查看对应年份的图例。</p><a href="https://esa-worldcover.org/en/data-access" target="_blank" rel="noopener">访问官方土地覆盖数据</a></div></details></li>
-          <li><details><summary>GlobalBuildingAtlas · 公开下载</summary><div class="topic-description"><p>提供建筑轮廓、高度栅格和 LoD1 三维建筑。打开项目的 Full Data Download，按研究范围找对应瓦片，按用途选 GBA.ODbLPolygon、GBA.Polygon、GBA.Height 或 GBA.LoD1。街区遮阴分析可用高度图，或将带高程信息的建筑数据栅格化后，与裸地高程构建 DSM。核对高度是离地高度还是绝对高程，并抽样与本地建筑资料比对。项目对不同产品分别采用 ODbL 或 CC BY-NC 4.0，复用前按所选产品确认。</p><a href="https://github.com/zhu-xlab/GlobalBuildingAtlas#full-data-download" target="_blank" rel="noopener">GlobalBuildingAtlas 下载与许可</a></div></details></li>
+      <li><details><summary>OpenStreetMap（OSM）</summary><div class="topic-description"><p>获取道路、建筑轮廓、水体和部分兴趣点。</p><p>在 Geofabrik 按地区下载 GeoPackage 或 Shapefile（以地区页面提供的格式为准），解压后在 QGIS 中加载并裁剪。需要更多原始标签时使用 .osm.pbf。单个街区可用 QuickOSM，按 building、highway 等标签查询并导出 GeoPackage。发布地图时标注 OpenStreetMap contributors，建筑高度缺失时另找数据补充。</p><a href="https://download.geofabrik.de/">下载地区数据</a> · <a href="https://plugins.qgis.org/plugins/QuickOSM/">安装 QuickOSM</a> · <a href="https://www.openstreetmap.org/copyright">OSM 署名与许可</a></div></details></li>
+      <li><details><summary>Copernicus DEM GLO-30</summary><div class="topic-description"><p>约 30 米数字表面模型，适合区域高程背景。</p><p>从 Copernicus DEM 官方集合页进入下载，选 GLO-30 和覆盖研究区的瓦片，再在 QGIS 中拼接、裁剪。它包含建筑与植被等地表高度，使用前确认是否需要裸地高程。</p><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM">访问官方高程数据</a></div></details></li>
+      <li><details><summary>ESA WorldCover</summary><div class="topic-description"><p>约 10 米全球土地覆盖分类，可用于提取建成区、树木、水体等类别。</p><p>在 WorldCover 数据页进入查看器，在 Download 中定位或绘制研究区，下载覆盖范围的 GeoTIFF 瓦片。使用类别编码前查看对应年份的图例。</p><a href="https://esa-worldcover.org/en/data-access">访问官方土地覆盖数据</a></div></details></li>
+          <li><details><summary>GlobalBuildingAtlas · 公开下载</summary><div class="topic-description"><p>提供建筑轮廓、高度栅格和 LoD1 三维建筑。打开项目的 Full Data Download，按研究范围找对应瓦片，按用途选 GBA.ODbLPolygon、GBA.Polygon、GBA.Height 或 GBA.LoD1。街区遮阴分析可用高度图，或将带高程信息的建筑数据栅格化后，与裸地高程构建 DSM。核对高度是离地高度还是绝对高程，并抽样与本地建筑资料比对。项目对不同产品分别采用 ODbL 或 CC BY-NC 4.0，复用前按所选产品确认。</p><a href="https://github.com/zhu-xlab/GlobalBuildingAtlas#full-data-download">GlobalBuildingAtlas 下载与许可</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="weather"><h2>气象与热环境观测</h2>
     <ul class="research-index">
-      <li><details><summary>ERA5-Land · 注册下载</summary><div class="topic-description"><p>从 Climate Data Store 选择研究区、日期、小时和变量。为热环境分析可下载气温、露点、风及辐射变量。使用前检查 UTC、辐射累计量与单位；街区尺度结果需要本地观测校验。</p><a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land" target="_blank" rel="noopener">Copernicus 数据产品</a></div></details></li>
-      <li><details><summary>中国地面气象站 · 按产品开放或申请</summary><div class="topic-description"><p>在中国气象数据服务入口按站点、时段和要素查询气温、湿度、风等。按产品页面办理访问；做热浪复盘时优先找同期观测，并检查缺测和站点迁移。</p><a href="https://k.data.cma.cn/mekb/?CategoryID=102&r=site%2Findexdata" target="_blank" rel="noopener">国家气象信息中心数据目录</a></div></details></li>
-      <li><details><summary>ECOSTRESS · 注册下载</summary><div class="topic-description"><p>从 NASA 产品页进入 Earthdata 搜索，按研究区和过境时间选择地表温度产品。也可通过 AppEEARS 裁剪研究区。下载温度及质量层，先核对过境时刻和云掩膜，再比较不同日期。</p><a href="https://ecostress.jpl.nasa.gov/data" target="_blank" rel="noopener">NASA ECOSTRESS 数据入口</a></div></details></li>
+      <li><details><summary>ERA5-Land · 注册下载</summary><div class="topic-description"><p>从 Climate Data Store 选择研究区、日期、小时和变量。为热环境分析可下载气温、露点、风及辐射变量。使用前检查 UTC、辐射累计量与单位；街区尺度结果需要本地观测校验。</p><a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land">Copernicus 数据产品</a></div></details></li>
+      <li><details><summary>中国地面气象站 · 按产品开放或申请</summary><div class="topic-description"><p>在中国气象数据服务入口按站点、时段和要素查询气温、湿度、风等。按产品页面办理访问；做热浪复盘时优先找同期观测，并检查缺测和站点迁移。</p><a href="https://k.data.cma.cn/mekb/?CategoryID=102&r=site%2Findexdata">国家气象信息中心数据目录</a></div></details></li>
+      <li><details><summary>ECOSTRESS · 注册下载</summary><div class="topic-description"><p>从 NASA 产品页进入 Earthdata 搜索，按研究区和过境时间选择地表温度产品。也可通过 AppEEARS 裁剪研究区。下载温度及质量层，先核对过境时刻和云掩膜，再比较不同日期。</p><a href="https://ecostress.jpl.nasa.gov/data">NASA ECOSTRESS 数据入口</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="population"><h2>人口与暴露底数</h2>
     <ul class="research-index">
-      <li><details><summary>WorldPop · 公开下载</summary><div class="topic-description"><p>在目录中选择国家、年份和 Population Counts 产品，下载人口栅格。用于估计居住人口的空间分布，与温度栅格叠加时保留人口计数意义，并核对模型年份。</p><a href="https://www.worldpop.org/datacatalog/" target="_blank" rel="noopener">WorldPop 数据目录</a></div></details></li>
-      <li><details><summary>GHSL · 公开下载</summary><div class="topic-description"><p>在下载向导中选 GHS-POP 或建成区产品，选择年份、分辨率和瓦片。适合跨城市比较人口与建成环境，注意区分历史估计和未来投影。</p><a href="https://human-settlement.emergency.copernicus.eu/downloadWizard.php" target="_blank" rel="noopener">欧盟 JRC 下载向导</a></div></details></li>
-      <li><details><summary>中国人口普查 · 公开汇总</summary><div class="topic-description"><p>在国家统计局查人口普查公报或年鉴，获取总人口、年龄结构和城乡等汇总表，用于校核人口栅格或构建暴露分母。合并空间数据前统一普查时点和行政边界。</p><a href="https://www.stats.gov.cn/sj/pcsj/" target="_blank" rel="noopener">国家统计局普查数据</a></div></details></li>
+      <li><details><summary>WorldPop · 公开下载</summary><div class="topic-description"><p>在目录中选择国家、年份和 Population Counts 产品，下载人口栅格。用于估计居住人口的空间分布，与温度栅格叠加时保留人口计数意义，并核对模型年份。</p><a href="https://www.worldpop.org/datacatalog/">WorldPop 数据目录</a></div></details></li>
+      <li><details><summary>GHSL · 公开下载</summary><div class="topic-description"><p>在下载向导中选 GHS-POP 或建成区产品，选择年份、分辨率和瓦片。适合跨城市比较人口与建成环境，注意区分历史估计和未来投影。</p><a href="https://human-settlement.emergency.copernicus.eu/downloadWizard.php">欧盟 JRC 下载向导</a></div></details></li>
+      <li><details><summary>中国人口普查 · 公开汇总</summary><div class="topic-description"><p>在国家统计局查人口普查公报或年鉴，获取总人口、年龄结构和城乡等汇总表，用于校核人口栅格或构建暴露分母。合并空间数据前统一普查时点和行政边界。</p><a href="https://www.stats.gov.cn/sj/pcsj/">国家统计局普查数据</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="mobility"><h2>出行、客流与手机信令</h2>
     <ul class="research-index">
-      <li><details><summary>手机信令 · 机构申请或合作</summary><div class="topic-description"><p>通过高校或课题组联系研究区运营商的省市政企部门（例如中国移动，咨询梧桐大数据相关服务），或联系掌握既有项目数据的交通、规划主管部门。提交研究用途、范围、时段、网格或交通小区尺度、小时或日尺度，优先请求聚合 OD、驻留人数或分时客流。询问覆盖人群、扩样方法、小样本抑制和交付条件。入口用于咨询，能否提供及授权范围以数据方答复为准。</p><a href="https://www.chinamobileltd.com/" target="_blank" rel="noopener">中国移动官方站</a></div></details></li>
-      <li><details><summary>深圳交通与政府开放数据 · 按目录开放</summary><div class="topic-description"><p>在深圳市政府数据开放平台按交通运输局或关键词查找站点、线路、客流和停车等条目。检查当期是否开放下载、API 或需要申请。未找到时，可通过平台的数据申请或需求征集联系数源单位。</p><a href="https://opendata.sz.gov.cn/" target="_blank" rel="noopener">深圳市政府数据开放平台</a></div></details></li>
-      <li><details><summary>Strava Metro · 申请访问</summary><div class="topic-description"><p>通过官方合作或学术入口申请聚合步行与骑行数据。说明研究区、时期与用途，获批后核对路段统计字段及覆盖。样本来自平台使用者，可与计数器或调查数据对照。</p><a href="https://metro.strava.com/" target="_blank" rel="noopener">Strava Metro 合作入口</a></div></details></li>
-      <li><details><summary>纽约 TLC 出租车 · 公开下载</summary><div class="topic-description"><p>从 NYC TLC 按月份与车辆类别下载行程记录。用出租车分区表连接起终点分区，按时段汇总 OD；适合练习出行分析，也可作为纽约案例数据。</p><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page" target="_blank" rel="noopener">NYC TLC 下载目录</a></div></details></li>
+      <li><details><summary>手机信令 · 机构申请或合作</summary><div class="topic-description"><p>通过高校或课题组联系研究区运营商的省市政企部门（例如中国移动，咨询梧桐大数据相关服务），或联系掌握既有项目数据的交通、规划主管部门。提交研究用途、范围、时段、网格或交通小区尺度、小时或日尺度，优先请求聚合 OD、驻留人数或分时客流。询问覆盖人群、扩样方法、小样本抑制和交付条件。入口用于咨询，能否提供及授权范围以数据方答复为准。</p><a href="https://www.chinamobileltd.com/">中国移动官方站</a></div></details></li>
+      <li><details><summary>深圳交通与政府开放数据 · 按目录开放</summary><div class="topic-description"><p>在深圳市政府数据开放平台按交通运输局或关键词查找站点、线路、客流和停车等条目。检查当期是否开放下载、API 或需要申请。未找到时，可通过平台的数据申请或需求征集联系数源单位。</p><a href="https://opendata.sz.gov.cn/">深圳市政府数据开放平台</a></div></details></li>
+      <li><details><summary>Strava Metro · 申请访问</summary><div class="topic-description"><p>通过官方合作或学术入口申请聚合步行与骑行数据。说明研究区、时期与用途，获批后核对路段统计字段及覆盖。样本来自平台使用者，可与计数器或调查数据对照。</p><a href="https://metro.strava.com/">Strava Metro 合作入口</a></div></details></li>
+      <li><details><summary>纽约 TLC 出租车 · 公开下载</summary><div class="topic-description"><p>从 NYC TLC 按月份与车辆类别下载行程记录。用出租车分区表连接起终点分区，按时段汇总 OD；适合练习出行分析，也可作为纽约案例数据。</p><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC TLC 下载目录</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="thermal-metrics">
     <h2>热舒适指标与实测</h2>
     <ul class="research-index">
-      <li><details><summary>MRT / Tmrt · 平均辐射温度</summary><div class="topic-description"><p>衡量人在某处接受的短波和长波辐射。街道设计对比可用 SOLWEIG；实测可用多方向辐射观测，或用黑球温度、同期气温、风速及球体参数估算。记录传感器高度、采样时段和日照条件。卫星地表温度不能直接代入 MRT。</p><a href="https://github.com/UMEP-dev/solweig#inputs-and-outputs" target="_blank" rel="noopener">SOLWEIG 辐射与 Tmrt 输出</a></div></details></li>
-      <li><details><summary>UTCI · 通用热气候指数</summary><div class="topic-description"><p>输入同期气温、MRT、相对湿度或水汽压，以及距地面 10 米的风速。可用 pythermalcomfort 批量计算。使用行人高度实测风速时，先说明转换方法和局限；保留输入有效范围检查，并报告热应激等级和持续时长。</p><a href="https://pythermalcomfort.readthedocs.io/en/latest/documentation/models.html" target="_blank" rel="noopener">pythermalcomfort 模型文档</a></div></details></li>
-      <li><details><summary>ERA5-HEAT · 现成的 MRT 与 UTCI</summary><div class="topic-description"><p>适合区域背景、跨城对比和长期热应激统计。在 Copernicus 数据库按日期和区域提取逐小时 MRT 或 UTCI。街道遮阴、树冠和建筑形态需要街区模型或实测另行刻画。</p><a href="https://cds.climate.copernicus.eu/datasets/derived-utci-historical" target="_blank" rel="noopener">Copernicus 热舒适数据入口</a></div></details></li>
+      <li><details><summary>MRT / Tmrt · 平均辐射温度</summary><div class="topic-description"><p>衡量人在某处接受的短波和长波辐射。街道设计对比可用 SOLWEIG；实测可用多方向辐射观测，或用黑球温度、同期气温、风速及球体参数估算。记录传感器高度、采样时段和日照条件。卫星地表温度不能直接代入 MRT。</p><a href="https://github.com/UMEP-dev/solweig#inputs-and-outputs">SOLWEIG 辐射与 Tmrt 输出</a></div></details></li>
+      <li><details><summary>UTCI · 通用热气候指数</summary><div class="topic-description"><p>输入同期气温、MRT、相对湿度或水汽压，以及距地面 10 米的风速。可用 pythermalcomfort 批量计算。使用行人高度实测风速时，先说明转换方法和局限；保留输入有效范围检查，并报告热应激等级和持续时长。</p><a href="https://pythermalcomfort.readthedocs.io/en/latest/documentation/models.html">pythermalcomfort 模型文档</a></div></details></li>
+      <li><details><summary>ERA5-HEAT · 现成的 MRT 与 UTCI</summary><div class="topic-description"><p>适合区域背景、跨城对比和长期热应激统计。在 Copernicus 数据库按日期和区域提取逐小时 MRT 或 UTCI。街道遮阴、树冠和建筑形态需要街区模型或实测另行刻画。</p><a href="https://cds.climate.copernicus.eu/datasets/derived-utci-historical">Copernicus 热舒适数据入口</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="street-vision">
     <h2>街景影像与视频识别</h2>
     <ul class="research-index">
-      <li><details><summary>Mapillary · 街景影像与元数据</summary><div class="topic-description"><p>按研究区检索具有地理位置、拍摄时间和方向的影像，先抽查街段覆盖、季节和镜头视角，再按官方 API 及条款获取样本。绿视率应使用统一视场、方向和抽样规则，并报告没有影像的街段。</p><a href="https://help.mapillary.com/hc/en-us/articles/360010234680-Accessing-imagery-and-data-through-the-Mapillary-API" target="_blank" rel="noopener">Mapillary API 获取说明</a></div></details></li>
-      <li><details><summary>Google Street View · 官方 API 与使用限制</summary><div class="topic-description"><p>适合先检查覆盖情况。若项目需要离线保存、批量分析、制作衍生数据或发布样本，先核对具体条款与授权。对于需长期归档的原始影像，可采用允许该用途的数据源或自行采集。</p><a href="https://developers.google.com/maps/documentation/streetview/policies" target="_blank" rel="noopener">Google Street View 使用政策</a></div></details></li>
-      <li><details><summary>Mapillary Vistas · 分割训练与验证</summary><div class="topic-description"><p>带像素标注的街景样本，可用于测试植被、天空、道路、人行道等类别。获取前查看数据集许可和类别表；另留一批研究城市的影像做独立测试，避免把相邻帧分进训练和测试集。</p><a href="https://ai.meta.com/ai-for-good/datasets/mapillary-training-datasets/" target="_blank" rel="noopener">官方训练数据集</a></div></details></li>
-      <li><details><summary>SAM 3 / SAM 3.1 · 第三代图像与视频分割</summary><div class="topic-description"><p>用类别词或示例定位目标并生成像素掩膜，可在视频中跟踪目标。项目仓库提供图像和视频示例，按说明申请权重、登录并核对许可。先用天空、树冠、人行道、骑行者等类别做小样本试验，再人工检查遮挡、逆光和远距离目标的误检漏检。</p><a href="https://github.com/facebookresearch/sam3" target="_blank" rel="noopener">Meta 官方代码、权重与示例</a></div></details></li>
-      <li><details><summary>YOLO + ByteTrack / BoT-SORT · 检测与跟踪</summary><div class="topic-description"><p>适合固定机位下的人流、骑行量和过线计数。先用检测模型识别目标，再在单段视频内跟踪并汇总计数。保留帧率和时间戳，核查遮挡后的重复计数。若需要真实距离或速度，须另做相机标定和尺度验证。</p><a href="https://docs.ultralytics.com/modes/track/" target="_blank" rel="noopener">Ultralytics 多目标跟踪文档</a></div></details></li>
-      <li><details><summary>自采照片、视频与热红外 · 现场观测</summary><div class="topic-description"><p>沿固定路线和时段同步记录 GPS、朝向、时刻和气象；普通影像用于提取可视特征，地表温度需用经标定的热红外仪器估计。抽样做人工标签和现场比对，发布结果优先用街段或时段汇总。</p><a href="https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html" target="_blank" rel="noopener">OpenCV 相机标定说明</a></div></details></li>
+      <li><details><summary>Mapillary · 街景影像与元数据</summary><div class="topic-description"><p>按研究区检索具有地理位置、拍摄时间和方向的影像，先抽查街段覆盖、季节和镜头视角，再按官方 API 及条款获取样本。绿视率应使用统一视场、方向和抽样规则，并报告没有影像的街段。</p><a href="https://help.mapillary.com/hc/en-us/articles/360010234680-Accessing-imagery-and-data-through-the-Mapillary-API">Mapillary API 获取说明</a></div></details></li>
+      <li><details><summary>Google Street View · 官方 API 与使用限制</summary><div class="topic-description"><p>适合先检查覆盖情况。若项目需要离线保存、批量分析、制作衍生数据或发布样本，先核对具体条款与授权。对于需长期归档的原始影像，可采用允许该用途的数据源或自行采集。</p><a href="https://developers.google.com/maps/documentation/streetview/policies">Google Street View 使用政策</a></div></details></li>
+      <li><details><summary>Mapillary Vistas · 分割训练与验证</summary><div class="topic-description"><p>带像素标注的街景样本，可用于测试植被、天空、道路、人行道等类别。获取前查看数据集许可和类别表；另留一批研究城市的影像做独立测试，避免把相邻帧分进训练和测试集。</p><a href="https://ai.meta.com/ai-for-good/datasets/mapillary-training-datasets/">官方训练数据集</a></div></details></li>
+      <li><details><summary>SAM 3 / SAM 3.1 · 第三代图像与视频分割</summary><div class="topic-description"><p>用类别词或示例定位目标并生成像素掩膜，可在视频中跟踪目标。项目仓库提供图像和视频示例，按说明申请权重、登录并核对许可。先用天空、树冠、人行道、骑行者等类别做小样本试验，再人工检查遮挡、逆光和远距离目标的误检漏检。</p><a href="https://github.com/facebookresearch/sam3">Meta 官方代码、权重与示例</a></div></details></li>
+      <li><details><summary>YOLO + ByteTrack / BoT-SORT · 检测与跟踪</summary><div class="topic-description"><p>适合固定机位下的人流、骑行量和过线计数。先用检测模型识别目标，再在单段视频内跟踪并汇总计数。保留帧率和时间戳，核查遮挡后的重复计数。若需要真实距离或速度，须另做相机标定和尺度验证。</p><a href="https://docs.ultralytics.com/modes/track/">Ultralytics 多目标跟踪文档</a></div></details></li>
+      <li><details><summary>自采照片、视频与热红外 · 现场观测</summary><div class="topic-description"><p>沿固定路线和时段同步记录 GPS、朝向、时刻和气象；普通影像用于提取可视特征，地表温度需用经标定的热红外仪器估计。抽样做人工标签和现场比对，发布结果优先用街段或时段汇总。</p><a href="https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html">OpenCV 相机标定说明</a></div></details></li>
     </ul>
   </section>
   <section class="wrap section" id="hazards-health">
     <h2>洪涝与复合环境风险</h2>
     <ul class="research-index">
-      <li><details><summary>GPM IMERG · 降水</summary><div class="topic-description"><p>在 NASA 目录按事件日期选择降水产品、时段和空间范围。用于热浪后暴雨、复合高温洪涝事件与城市间流动的背景分析。核对累计口径，并对照地面雨量站。</p><a href="https://gpm.nasa.gov/data/directory" target="_blank" rel="noopener">NASA 降水数据目录</a></div></details></li>
-      <li><details><summary>全国城市空气质量 · 官方汇总</summary><div class="topic-description"><p>查询生态环境部公布的城市空气质量和污染物汇总，用于筛选复合热暴露与污染事件。需要逐站逐小时历史值时，通过当地生态环境主管部门或监测机构查询可用产品或申请方式。</p><a href="https://www.mee.gov.cn/hjzl/dqhj/qgkqzlzk/" target="_blank" rel="noopener">生态环境部全国空气质量状况</a></div></details></li>
+      <li><details><summary>GPM IMERG · 降水</summary><div class="topic-description"><p>在 NASA 目录按事件日期选择降水产品、时段和空间范围。用于热浪后暴雨、复合高温洪涝事件与城市间流动的背景分析。核对累计口径，并对照地面雨量站。</p><a href="https://gpm.nasa.gov/data/directory">NASA 降水数据目录</a></div></details></li>
+      <li><details><summary>全国城市空气质量 · 官方汇总</summary><div class="topic-description"><p>查询生态环境部公布的城市空气质量和污染物汇总，用于筛选复合热暴露与污染事件。需要逐站逐小时历史值时，通过当地生态环境主管部门或监测机构查询可用产品或申请方式。</p><a href="https://www.mee.gov.cn/hjzl/dqhj/qgkqzlzk/">生态环境部全国空气质量状况</a></div></details></li>
     </ul>
   </section>
   </main>
@@ -173,30 +173,30 @@
     <div class="wrap">
       <div class="footer-columns">
         <div>
-          <section><h2><a href="about.html#consortium" target="_blank" rel="noopener">合作联盟</a></h2></section>
-          <section class="footer-social"><h2><a href="about.html#contact" target="_blank" rel="noopener">社交媒体</a></h2><ul><li><a href="assets/wechat-qr.jpg" target="_blank" rel="noopener" aria-label="微信公众号二维码"><img src="assets/wechat.svg" alt="" width="24" height="24"></a></li><li><a href="assets/xiaohongshu-qr.png" target="_blank" rel="noopener" aria-label="小红书二维码"><img src="assets/xiaohongshu.svg" alt="" width="24" height="24"></a></li></ul></section>
+          <section><h2><a href="about.html#consortium">合作联盟</a></h2></section>
+          <section class="footer-social"><h2><a href="about.html#contact">社交媒体</a></h2><ul><li><a href="assets/wechat-qr.jpg" aria-label="微信公众号二维码"><img src="assets/wechat.svg" alt="" width="24" height="24"></a></li><li><a href="assets/xiaohongshu-qr.png" aria-label="小红书二维码"><img src="assets/xiaohongshu.svg" alt="" width="24" height="24"></a></li></ul></section>
         </div>
-        <section><h2><a href="publications.html" target="_blank" rel="noopener">研究成果</a></h2>
+        <section><h2><a href="publications.html">研究成果</a></h2>
           <ul class="footer-publications">
-            <li><a href="https://doi.org/10.1016/j.tra.2026.105317" target="_blank" rel="noopener">街道尺度的骑行热暴露制图</a><cite lang="en">Transportation Research Part A</cite></li>
-            <li><a href="https://doi.org/10.1016/j.scs.2026.107895" target="_blank" rel="noopener">卫星地表温度能否反映骑行热风险？</a><cite lang="en">Sustainable Cities and Society</cite></li>
-            <li><a href="https://doi.org/10.1016/j.eiar.2026.108363" target="_blank" rel="noopener">人工智能在城市极端高温管理中的应用</a><cite lang="en">Environmental Impact Assessment Review</cite></li>
+            <li><a href="https://doi.org/10.1016/j.tra.2026.105317">街道尺度的骑行热暴露制图</a><cite lang="en">Transportation Research Part A</cite></li>
+            <li><a href="https://doi.org/10.1016/j.scs.2026.107895">卫星地表温度能否反映骑行热风险？</a><cite lang="en">Sustainable Cities and Society</cite></li>
+            <li><a href="https://doi.org/10.1016/j.eiar.2026.108363">人工智能在城市极端高温管理中的应用</a><cite lang="en">Environmental Impact Assessment Review</cite></li>
           </ul>
-          <a class="footer-column-action" href="publications.html" target="_blank" rel="noopener">浏览全部论文</a>
+          <a class="footer-column-action" href="publications.html">浏览全部论文</a>
         </section>
-        <section><h2><a href="about.html#updates" target="_blank" rel="noopener">通讯</a></h2><details class="footer-disclosure" open><summary>2026</summary><ul><li><time datetime="2026-11-19">2026 年 11 月 19 日</time><a href="about.html#updates" target="_blank" rel="noopener">课题组第一次组会</a></li></ul></details></section>
-        <section><h2><a href="opportunities.html" target="_blank" rel="noopener">招聘招生</a></h2><details class="footer-disclosure" open><summary>申请方式</summary><ul class="footer-positions"><li><a href="opportunities.html#postdoc" target="_blank" rel="noopener">博士后 <span>2 名</span></a></li><li><a href="opportunities.html#research-assistant" target="_blank" rel="noopener">全职科研助理 <span>2 名</span></a></li><li><a href="opportunities.html#part-time" target="_blank" rel="noopener">兼职科研助理 <span>3–5 名</span></a></li><li><a href="opportunities.html#phd" target="_blank" rel="noopener">博士研究生 <span>2027 / 2028 学年</span></a></li><li><a href="opportunities.html#masters" target="_blank" rel="noopener">硕士研究生 <span>2027 / 2028 学年</span></a></li><li><a href="opportunities.html#international" target="_blank" rel="noopener">港澳台及国际硕士研究生 <span>2027 / 2028 学年</span></a></li></ul><a class="footer-column-action" href="opportunities.html#apply" target="_blank" rel="noopener">查看申请方式</a></details></section>
-        <section><h2><a href="people.html#team" target="_blank" rel="noopener">团队成员</a></h2>
-          <details class="footer-disclosure"><summary>现任研究成员</summary><a href="people.html#team" target="_blank" rel="noopener">浏览团队成员</a></details>
-          <h2 class="footer-team-extra"><a href="research.html#ongoing-projects" target="_blank" rel="noopener">在研项目</a></h2>
-          <h2 class="footer-team-extra"><a href="people.html#org-chart" target="_blank" rel="noopener">组织架构</a></h2>
+        <section><h2><a href="about.html#updates">通讯</a></h2><details class="footer-disclosure" open><summary>2026</summary><ul><li><time datetime="2026-11-19">2026 年 11 月 19 日</time><a href="about.html#updates">课题组第一次组会</a></li></ul></details></section>
+        <section><h2><a href="opportunities.html">招聘招生</a></h2><details class="footer-disclosure" open><summary>申请方式</summary><ul class="footer-positions"><li><a href="opportunities.html#postdoc">博士后 <span>2 名</span></a></li><li><a href="opportunities.html#research-assistant">全职科研助理 <span>2 名</span></a></li><li><a href="opportunities.html#part-time">兼职科研助理 <span>3–5 名</span></a></li><li><a href="opportunities.html#phd">博士研究生 <span>2027 / 2028 学年</span></a></li><li><a href="opportunities.html#masters">硕士研究生 <span>2027 / 2028 学年</span></a></li><li><a href="opportunities.html#international">港澳台及国际硕士研究生 <span>2027 / 2028 学年</span></a></li></ul><a class="footer-column-action" href="opportunities.html#apply">查看申请方式</a></details></section>
+        <section><h2><a href="people.html#team">团队成员</a></h2>
+          <details class="footer-disclosure"><summary>现任研究成员</summary><a href="people.html#team">浏览团队成员</a></details>
+          <h2 class="footer-team-extra"><a href="research.html#ongoing-projects">在研项目</a></h2>
+          <h2 class="footer-team-extra"><a href="people.html#org-chart">组织架构</a></h2>
         </section>
       </div>
       <div class="footer-info">
-        <a class="footer-logo" href="index.html" target="_blank" rel="noopener"><span class="brand-mark"><img src="assets/lab-logo.png" alt="" width="48" height="48"></span><span class="brand-name"><span lang="zh-CN">热动城市</span><span lang="en">Heat in Motion Lab</span></span></a>
-        <p>For more information about the Heat in Motion Lab, please visit <a href="https://jinruii.github.io/" target="_blank" rel="noopener">jinruii.github.io</a>.</p>
-        <address><strong>Heat in Motion Laboratory</strong><br>深圳市南山区北大深研院C栋<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E7%A0%94%E7%A9%B6%E7%94%9F%E9%99%A2%20C%E6%A0%8B%20%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8D%97%E5%B1%B1%E5%8C%BA" target="_blank" rel="noopener">在 Google 地图中查看</a></address>
-        <p><a href="mailto:jin.rui@pku.edu.cn">jin.rui@pku.edu.cn</a><br><a href="tel:+8675526032141">+86 755 2603 2141</a> （学院招生办公室）<br><a href="https://urban.pkusz.edu.cn/info/1013/3911.htm" target="_blank" rel="noopener">芮今老师的北大主页</a></p>
+        <a class="footer-logo" href="index.html"><span class="brand-mark"><img src="assets/lab-logo.png" alt="" width="48" height="48"></span><span class="brand-name"><span lang="zh-CN">热动城市</span><span lang="en">Heat in Motion Lab</span></span></a>
+        <p>For more information about the Heat in Motion Lab, please visit <a href="https://jinruii.github.io/">jinruii.github.io</a>.</p>
+        <address><strong>Heat in Motion Laboratory</strong><br>深圳市南山区北大深研院C栋<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E7%A0%94%E7%A9%B6%E7%94%9F%E9%99%A2%20C%E6%A0%8B%20%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8D%97%E5%B1%B1%E5%8C%BA">在 Google 地图中查看</a></address>
+        <p><a href="mailto:jin.rui@pku.edu.cn">jin.rui@pku.edu.cn</a><br><a href="tel:+8675526032141">+86 755 2603 2141</a> （学院招生办公室）<br><a href="https://urban.pkusz.edu.cn/info/1013/3911.htm">芮今老师的北大主页</a></p>
       </div>
     </div>
   </footer>
