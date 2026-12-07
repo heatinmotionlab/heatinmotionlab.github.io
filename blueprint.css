@@ -118,12 +118,12 @@ h3 { font-size: 1.05rem; }
   .journal-home .cover-pane:not(.cover-title) .cover-face { padding: var(--space-1); }
 }
 .journal-home { --header-ground: var(--surface); }
-.journal-home .site-header, .journal-home .photo-hero {
+.site-header, .journal-home .photo-hero {
   width: min(74rem, calc(100% - 16px));
   margin-inline: auto;
   border: 1px solid #f4f5ee91;
 }
-.journal-home .site-header {
+.site-header {
   margin-top: var(--space-2);
   border-bottom: 0;
   border-radius: var(--radius) var(--radius) 0 0;
@@ -132,13 +132,13 @@ h3 { font-size: 1.05rem; }
   border-top: 0;
   border-radius: 0 0 var(--radius) var(--radius);
 }
-.journal-home .site-header nav a {
+.site-header nav a, .site-header nav a[aria-current] {
   position: relative;
   isolation: isolate;
   border: 0;
   background: none;
 }
-.journal-home .site-header nav a::before {
+.site-header nav a::before {
   content: "";
   position: absolute;
   inset: 4px 2px;
@@ -146,12 +146,12 @@ h3 { font-size: 1.05rem; }
   border: 1px solid #f4f5ee66;
   border-radius: 6px;
 }
-.journal-home .site-header nav :is(a:hover, [aria-current="page"])::before {
+.site-header nav :is(a:hover, [aria-current])::before {
   border-color: #f4f5eec2;
   background: #87c4ff26;
 }
 @media (min-width: 54rem) {
-  .journal-home .site-header nav a::before { transform: skewX(-10deg); }
+  .site-header nav a::before { transform: skewX(-10deg); }
 }
 .hero, .section { border-bottom: 0; }
 .site-footer .footer-info { border-top: 0; }
