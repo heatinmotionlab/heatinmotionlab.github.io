@@ -19,12 +19,13 @@
 .journal-home { --header-ground: var(--surface); }
 .cover-grid-lines { display: none; }
 .cover-face {
-  background: linear-gradient(145deg, #22588ac9, #123d70d9);
+  background: linear-gradient(145deg, #18568a80, #103865a3);
   border: 1px solid var(--line);
-  box-shadow: var(--glass-highlight);
-  backdrop-filter: blur(10px);
+  box-shadow: var(--glass-highlight), 0 4px 16px #071f3a38;
+  backdrop-filter: blur(3px);
+  text-shadow: 0 1px 3px #071f3a, 0 0 10px #071f3ab3;
 }
-a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #2a659ac9, #123d70d9); }
+a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, #103865a3); }
 .skip, .tiles li { background: var(--panel); }
 .filters input, .filters select { background: var(--panel); }
 .filters select option { background: var(--blueprint-panel); }
