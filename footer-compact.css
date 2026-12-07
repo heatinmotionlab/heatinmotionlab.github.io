@@ -8,7 +8,7 @@
 .site-footer > .wrap { width: min(100% - 32px, 90rem); margin-inline: auto; }
 .footer-columns, .footer-info { display: grid; gap: 24px; }
 .footer-columns { grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: 32px; }
-.footer-info { grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #68615f; padding-top: 16px; }
+.footer-info { grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #68615f; padding-top: 16px; }
 .site-footer h2 { font: 700 0.8125rem/1.35 system-ui, sans-serif; color: #fff; margin: 0 0 8px; }
 .site-footer p, .site-footer ul { margin: 0 0 8px; }
 .site-footer ul { list-style: none; padding: 0; }
