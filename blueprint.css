@@ -44,20 +44,27 @@ h3 { font-size: 1.05rem; }
   filter: saturate(.85);
 }
 .journal-home .cover-title { grid-area: 1 / 1 / 2 / 4; }
-.journal-home .cover-research { grid-area: 2 / 1 / 3 / 3; }
-.journal-home .cover-papers { grid-area: 2 / 3 / 3 / 5; }
-.journal-home .cover-people { grid-area: 2 / 5 / 3 / 7; }
+.journal-home .cover-research { grid-area: 2 / 1; }
+.journal-home .cover-papers { grid-area: 2 / 2; }
+.journal-home .cover-people { grid-area: 2 / 3; }
+.journal-home .cover-news { grid-area: 2 / 4; }
+.journal-home .cover-sources { grid-area: 2 / 5; }
+.journal-home .cover-lab-data { grid-area: 2 / 6; }
 .journal-home .cover-pane { background: #194877 var(--cover-image) center / cover; }
 .journal-home .cover-title { --cover-image: url("assets/lab-meeting.jpg"); }
 .journal-home .cover-research { --cover-image: url("assets/lab-meeting-presentation.jpg"); }
 .journal-home .cover-papers { --cover-image: url("assets/research-cycling-heat.webp"); }
 .journal-home .cover-people { --cover-image: url("assets/lab-meeting-team.jpg"); }
+.journal-home .cover-news { --cover-image: url("assets/lab-meeting.jpg"); }
+.journal-home .cover-sources { --cover-image: url("assets/resource-openstreetmap.svg"); background-size: auto 110%; }
+.journal-home .cover-lab-data { --cover-image: url("assets/paper-cyclist-thermal-fig6.jpg"); }
 .journal-home .cover-pane .cover-face {
   background: linear-gradient(135deg, #225688e8, #133c68f2);
   backdrop-filter: none;
 }
 .journal-home .cover-title .cover-face { padding: clamp(16px, 4vw, 40px); }
 .journal-home .cover-pane strong { font-size: 1rem; }
+.journal-home a.cover-pane .cover-face { justify-content: center; }
 .journal-home .home-editorial { width: min(64rem, calc(100% - 32px)); }
 .journal-home .home-editorial .section-head { margin-bottom: var(--space-2); }
 .journal-home .research-index .gallery-cover { aspect-ratio: 4 / 3; }
@@ -117,6 +124,9 @@ h3 { font-size: 1.05rem; }
   .journal-home .cover-research { grid-area: 3 / 1 / 4 / 3; }
   .journal-home .cover-papers { grid-area: 3 / 3 / 4 / 5; }
   .journal-home .cover-people { grid-area: 3 / 5 / 4 / 7; }
+  .journal-home .cover-news { grid-area: 4 / 1 / 5 / 3; }
+  .journal-home .cover-sources { grid-area: 4 / 3 / 5 / 5; }
+  .journal-home .cover-lab-data { grid-area: 4 / 5 / 5 / 7; }
   .journal-home .cover-pane:not(.cover-title) .cover-face { padding: var(--space-1); }
 }
 .journal-home { --header-ground: var(--surface); }
