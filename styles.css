@@ -281,3 +281,14 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
 .research-index summary:hover, .research-index details[open] summary { color: var(--primary); }
 .topic-description { padding-bottom: var(--space-2); }
 .home-filter { max-width: 32rem; }
+
+.resource-guide { max-width: 36rem; }
+.resource-guide fieldset { border: 0; padding: 0; margin: 0 0 var(--space-2); min-inline-size: 0; }
+.resource-guide legend { padding: 0; margin-bottom: var(--space-1); font-weight: 700; }
+.resource-guide label { display: flex; align-items: center; gap: var(--space-1); min-height: var(--control-height); cursor: pointer; }
+.resource-guide input { margin: 0; accent-color: var(--primary); }
+.guide-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.resource-guide button, .guide-result button { min-height: var(--control-height); border: 1px solid var(--primary); border-radius: var(--radius); padding: var(--space-1) var(--space-2); background: var(--panel); color: var(--primary); font: inherit; cursor: pointer; }
+.resource-guide button[type=submit] { background: var(--primary); color: white; }
+.guide-result { border-inline-start: 2px solid var(--primary); padding-inline-start: var(--space-2); }
+.guide-result li a { display: inline-flex; align-items: center; min-height: var(--control-height); }

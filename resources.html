@@ -7,6 +7,7 @@
   <title>数据资源 | Heat in Motion Lab</title>
   <link rel="stylesheet" href="styles.css">
 
+  <script src="resource-guide.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到主要内容</a>
@@ -28,8 +29,32 @@
     <p class="intro">城市热环境研究常用的遥感影像、模拟工具和 GIS 数据。</p>
     <ul class="links"><li><a href="#landsat">卫星遥感</a></li><li><a href="#simulation">微气候模拟</a></li><li><a href="#gis">GIS 数据</a></li><li><a href="#weather">气象观测</a></li><li><a href="#population">人口</a></li><li><a href="#mobility">出行与信令</a></li><li><a href="#thermal-metrics">热舒适指标与实测</a></li><li><a href="#street-vision">街景影像与视频识别</a></li><li><a href="#hazards-health">洪涝与复合环境风险</a></li></ul>
   </div></div>
-  <section class="wrap section" aria-labelledby="resource-start">
-    <h2 id="resource-start">按研究任务选数据</h2>
+  <section class="wrap section" id="resource-guide" aria-labelledby="resource-start" hidden>
+    <h2 id="resource-start">按研究任务找资源</h2>
+    <form class="resource-guide">
+      <fieldset data-step="1">
+        <legend>第 1 步：你想研究什么？</legend>
+        <label><input type="radio" name="task" value="comfort" required> 街道遮阴与室外热舒适</label>
+        <label><input type="radio" name="task" value="temperature"> 城市地表温度与热浪</label>
+        <label><input type="radio" name="task" value="exposure"> 人群热暴露与出行</label>
+        <label><input type="radio" name="task" value="vision"> 街景分析与视频识别</label>
+        <label><input type="radio" name="task" value="hazards"> 洪涝与复合环境风险</label>
+      </fieldset>
+      <fieldset data-step="2" hidden disabled>
+        <legend>第 2 步：你现在需要什么？</legend>
+        <label><input type="radio" name="stage" value="data" required> 找数据与获取渠道</label>
+        <label><input type="radio" name="stage" value="method"> 选工具与分析方法</label>
+      </fieldset>
+      <div class="guide-actions"><button type="submit">继续</button><button type="button" data-back hidden>上一步</button></div>
+    </form>
+    <div class="guide-result" hidden>
+      <h3 tabindex="-1"></h3>
+      <ol></ol>
+      <button type="button" data-change>修改选择</button>
+    </div>
+  </section>
+  <section class="wrap section" aria-labelledby="resource-overview">
+    <h2 id="resource-overview">常见研究的数据组合</h2>
     <ul>
       <li><strong>街区遮阴与热舒适：</strong>建筑高度与树冠结构、地形和土地覆盖，加上逐时气象驱动。先准备网格，再跑 SOLWEIG 对比方案。</li>
       <li><strong>城市热环境制图：</strong>用同期 Landsat 或 ECOSTRESS 比较地表温度，结合气象站解释天气背景，用 Sentinel-2 或 WorldCover 区分下垫面。</li>
