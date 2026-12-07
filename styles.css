@@ -198,17 +198,25 @@ a:hover { text-decoration-thickness: 2px; }
 .cover-title .eyebrow { color: var(--route, var(--primary)); }
 .affiliation { color: var(--muted); margin: var(--space-2) 0 0; }
 a.cover-pane {
-  display: flex;
+  display: grid;
   min-height: var(--control-height);
+  padding: 0;
+  background: transparent;
+  text-decoration: none;
+  perspective: 900px;
+}
+.cover-face {
+  display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: var(--space-1);
-  text-decoration: none;
-  transition: background 160ms ease, transform 180ms ease;
+  padding: var(--space-2);
+  background: var(--panel);
+  border-radius: var(--radius);
 }
-a.cover-pane:hover { background: var(--cover-mat); }
+a.cover-pane:hover .cover-face { background: var(--cover-mat); }
 a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
-.cover-pane span { font-family: var(--mono); font-size: .875rem; color: var(--route, var(--primary)); }
+.cover-face > span { font-family: var(--mono); font-size: .875rem; color: var(--route, var(--primary)); }
 .cover-pane strong { font-size: clamp(1rem, 2.25vw, 1.75rem); }
 .cover-research { grid-area: 2 / 3; }
 .cover-papers { grid-area: 3 / 2; --route: var(--orange); }
@@ -226,26 +234,12 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
   .cover-papers { grid-area: 3 / 1; }
   .cover-people { grid-area: 4 / 2; }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .cover-photo { transition: object-position 280ms ease-out; }
-  .photo-grid:has(a.cover-pane:is(:hover, :focus-visible)) .cover-photo { object-position: center 54%; }
-  a.cover-pane:is(:hover, :focus-visible) { transform: translateY(-2px); }
-  a.cover-pane:active { transform: translateY(1px); }
-  .cover-pane strong::after {
-    content: "";
-    display: block;
-    width: 24px;
-    height: 2px;
-    margin-top: var(--space-1);
-    background: var(--route, var(--primary));
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 180ms ease-out;
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cover-face {
+    backface-visibility: hidden;
+    transition: transform 360ms ease, background 160ms ease;
   }
-  a.cover-pane:is(:hover, :focus-visible) strong::after { transform: scaleX(1); }
-}
-@media (prefers-reduced-motion: reduce) {
-  a.cover-pane { transition: none; }
+  a.cover-pane:hover .cover-face { transform: rotateY(180deg); }
 }
 
 .header-inner .brand { flex-direction: row; align-items: center; gap: var(--space-1); }
