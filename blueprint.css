@@ -91,8 +91,13 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   border-radius: var(--radius);
 }
 .resource-guide legend { padding-inline: var(--space-1); }
-.resource-guide .guide-actions { margin-top: var(--space-3); }
-.resource-guide button[type=submit] {
+.resource-guide .guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.resource-guide .guide-actions button {
   min-height: var(--control-height);
   padding: var(--space-1) var(--space-3);
   border: 1px solid #cbe7ff9c;
@@ -103,6 +108,11 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .resource-guide button[type=submit]:hover {
   background: linear-gradient(145deg, #74b6ee85, #427bb544);
 }
+.resource-guide button[data-back] {
+  background: linear-gradient(145deg, #74b6ee3d, #427bb51f);
+  border-color: #cbe7ff70;
+}
+.resource-guide button[data-back]:hover { background: linear-gradient(145deg, #74b6ee66, #427bb52b); }
 .tiles li, .filters input, .filters select, .people-profile,
 .resource-guide button, .guide-result button, .blueprint-cover {
   box-shadow: var(--glass-highlight);
