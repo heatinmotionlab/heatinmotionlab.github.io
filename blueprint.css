@@ -127,6 +127,7 @@ h3 { font-size: 1.05rem; }
   margin-top: var(--space-2);
   border-radius: var(--radius);
 }
+body:not(.journal-home) .header-inner { padding-block: var(--space-1); }
 .journal-home .site-header {
   border-bottom: 0;
   border-radius: var(--radius) var(--radius) 0 0;
