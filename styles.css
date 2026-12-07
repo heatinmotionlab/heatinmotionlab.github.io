@@ -311,3 +311,13 @@ a.cover-pane:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
   .career-list li { grid-template-columns: minmax(0, 1fr); }
   .career-list li > span { justify-self: start; }
 }
+
+.cover-pane.is-flipped .cover-face { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .cover-pane.is-flipped .cover-face {
+    visibility: visible;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    transition: transform 360ms ease;
+  }
+}
