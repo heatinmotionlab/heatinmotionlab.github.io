@@ -5,7 +5,25 @@ const previous = controls.querySelector('[data-previous]');
 const next = controls.querySelector('[data-next]');
 const page = controls.querySelector('output');
 let activeIndex = 0;
-let touchStart;
+
+function makePreview(className, step) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = `research-preview ${className}`;
+  button.addEventListener('click', () => showTopic(activeIndex + step, true));
+  return button;
+}
+
+const previewAbove = makePreview('research-preview--above', -1);
+const previewBelow = makePreview('research-preview--below', 1);
+researchBook.prepend(previewAbove);
+controls.before(previewBelow);
+
+function updatePreview(button, topic, arrow) {
+  button.hidden = !topic;
+  if (!topic) return;
+  button.textContent = `${arrow}  ${topic.querySelector('h2').textContent}`;
+}
 
 function showTopic(index, updateAddress = false) {
   if (index < 0 || index >= topics.length) return;
@@ -16,6 +34,8 @@ function showTopic(index, updateAddress = false) {
   previous.disabled = index === 0;
   next.disabled = index === topics.length - 1;
   page.textContent = `${index + 1} / ${topics.length}`;
+  updatePreview(previewAbove, topics[index - 1], '↑');
+  updatePreview(previewBelow, topics[index + 1], '↓');
   if (updateAddress) history.replaceState(null, '', `#${topics[index].id}`);
 }
 
@@ -27,21 +47,9 @@ function showAddressTopic() {
 previous.addEventListener('click', () => showTopic(activeIndex - 1, true));
 next.addEventListener('click', () => showTopic(activeIndex + 1, true));
 researchBook.addEventListener('keydown', event => {
-  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  if (event.key !== 'ArrowUp' && event.key !== 'ArrowDown') return;
   event.preventDefault();
-  showTopic(activeIndex + (event.key === 'ArrowLeft' ? -1 : 1), true);
-});
-researchBook.addEventListener('pointerdown', event => {
-  if (event.pointerType !== 'touch' || event.target.closest('a, button')) return;
-  touchStart = { x: event.clientX, y: event.clientY };
-});
-researchBook.addEventListener('pointercancel', () => { touchStart = null; });
-researchBook.addEventListener('pointerup', event => {
-  if (!touchStart || event.pointerType !== 'touch') return;
-  const x = event.clientX - touchStart.x;
-  const y = event.clientY - touchStart.y;
-  touchStart = null;
-  if (Math.abs(x) > 48 && Math.abs(x) > Math.abs(y) * 1.4) showTopic(activeIndex + (x < 0 ? 1 : -1), true);
+  showTopic(activeIndex + (event.key === 'ArrowUp' ? -1 : 1), true);
 });
 window.addEventListener('hashchange', showAddressTopic);
 showAddressTopic();
