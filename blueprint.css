@@ -173,7 +173,7 @@ body:not(.journal-home) .header-inner { padding-block: var(--space-1); }
   border-radius: 8px;
   background: #fff;
 }
-.site-header .brand-mark img, .footer-logo .brand-mark img { transform: scale(1.65); }
+.site-header .brand-mark img, .footer-logo .brand-mark img { transform: translateX(-2px) scale(1.65); }
 .footer-info .footer-logo { display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--control-height); }
 .footer-logo .brand-mark { flex: 0 0 auto; }
 .footer-logo .brand-name { font-weight: 700; line-height: 1.35; }
