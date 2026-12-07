@@ -1,0 +1,38 @@
+.site-footer {
+  background: #101010;
+  color: #e7e3de;
+  padding: 24px 0 16px;
+  font: 0.8125rem/1.45 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.site-footer > .wrap { width: min(100% - 32px, 90rem); margin-inline: auto; }
+.footer-columns, .footer-info { display: grid; gap: 24px; }
+.footer-columns { grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: 32px; }
+.footer-info { grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #68615f; padding-top: 16px; }
+.site-footer h2 { font: 700 0.875rem/1.35 system-ui, sans-serif; color: #fff; margin: 0 0 8px; }
+.site-footer p, .site-footer ul { margin: 0 0 8px; }
+.site-footer ul { list-style: none; padding: 0; }
+.site-footer a { color: #f7f1ec; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+.site-footer a:focus-visible, .site-footer summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.site-footer time, .site-footer cite, .footer-positions span { color: #c8bfb9; }
+.site-footer time, .site-footer cite, .footer-brand span { display: block; }
+.footer-publications li + li, .footer-positions li + li { margin-top: 12px; }
+.footer-social, .site-footer .footer-team-extra { margin-top: 24px; }
+.footer-brand strong { color: #fff; }
+.site-footer .footer-social ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-social a { display: inline-grid; place-items: center; width: 44px; height: 44px; }
+.footer-social img { display: block; width: 22px; height: 22px; }
+.footer-disclosure summary { cursor: pointer; padding-block: 4px; color: #f7f1ec; font-weight: 600; }
+.footer-disclosure > :not(summary) { margin-inline-start: 8px; }
+@media (max-width: 49rem) {
+  .footer-columns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 42rem) {
+  .footer-columns, .footer-info { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .site-footer h2 a, .site-footer li > a, .footer-disclosure summary { display: flex; align-items: center; min-height: 44px; }
+  .footer-disclosure summary { display: list-item; align-content: center; }
+}
+@media (max-width: 24rem) {
+  .footer-columns, .footer-info { grid-template-columns: minmax(0, 1fr); }
+}
