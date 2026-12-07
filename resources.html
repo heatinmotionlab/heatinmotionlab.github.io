@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="城市热环境研究常用的公开遥感数据与下载攻略。">
+  <title>数据资源 | Heat in Motion Lab</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/lab-logo.png" alt="" width="48" height="48"></span><span class="brand-name">热动城市 <span lang="en">Heat in Motion Lab</span></span></a>
+    <nav aria-label="主导航"><ul>
+      <li><a href="index.html">首页<span lang="en">Home</span></a></li>
+      <li><a href="research.html">研究方向<span lang="en">Research</span></a></li>
+      <li><a href="publications.html">研究成果<span lang="en">Publications</span></a></li>
+      <li><a href="people.html">团队成员<span lang="en">People</span></a></li>
+      <li><a href="resources.html" aria-current="page">数据资源<span lang="en">Data</span></a></li>
+      <li><a href="about.html">关于我们<span lang="en">About</span></a></li>
+    </ul></nav>
+  </div></header>
+  <main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="eyebrow" lang="en">Open Data</p>
+    <h1>数据资源</h1>
+    <p class="intro">用于城市热环境研究的公开数据、官方下载入口和操作步骤。</p>
+  </div></div>
+  <section class="wrap section" aria-labelledby="landsat">
+    <h2 id="landsat">Landsat 8/9</h2>
+    <p>适合单景城市地表温度和地表反射率分析。下载地表温度时，选含温度波段的 Collection 2 Level-2 <code>L2SP</code> 产品。</p>
+    <ol>
+      <li>登录 USGS EarthExplorer，在 Search Criteria 里圈定研究区并设置起止日期。</li>
+      <li>在 Data Sets 中选择 Landsat Collection 2 Level-2 → Landsat 8–9 OLI/TIRS。只用 Landsat 8 时，在结果中选择产品 ID 以 <code>LC08</code> 开头的影像。</li>
+      <li>预览影像，确认研究区内的云量，再从 Download Options 下载整景或所需文件。分析地表温度时保留 <code>ST_B10</code>、<code>QA_PIXEL</code> 和元数据。</li>
+    </ol>
+    <p><a href="https://earthexplorer.usgs.gov/">打开 EarthExplorer</a> · <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS 地表温度产品说明</a></p>
+  </section>
+  <section class="wrap section" aria-labelledby="sentinel">
+    <h2 id="sentinel">Sentinel-2 L2A</h2>
+    <p>适合提取植被、水体和土地覆盖，可作为地表温度分析的辅助数据。</p>
+    <ol>
+      <li>打开 Copernicus Browser，登录后定位研究区并设定日期范围。</li>
+      <li>选择 Sentinel-2 L2A，筛选云量并预览影像。</li>
+      <li>在搜索结果中下载原始产品。只需部分波段或范围时，可使用影像下载面板的 Analytical 选项导出 GeoTIFF。</li>
+    </ol>
+    <p><a href="https://browser.dataspace.copernicus.eu/">打开 Copernicus Browser</a> · <a href="https://documentation.dataspace.copernicus.eu/Applications/Browser.html">官方操作说明</a></p>
+  </section>
+  <section class="wrap section" aria-labelledby="modis">
+    <h2 id="modis">MODIS 地表温度</h2>
+    <p>适合区域尺度日间和夜间温度比较。Terra MODIS <code>MOD11A1.061</code> 提供约 1 公里分辨率的逐日数据。</p>
+    <ol>
+      <li>使用 NASA Earthdata 账号登录 AppEEARS，进入 Extract → Area Sample。</li>
+      <li>上传或绘制研究区，设置日期，选择 <code>MOD11A1.061</code> 的日间或夜间地表温度及对应的质量控制图层。</li>
+      <li>选择 GeoTIFF 格式并提交。任务完成后，在结果页下载影像和质量文件。</li>
+    </ol>
+    <p><a href="https://appeears.earthdatacloud.nasa.gov/">打开 NASA AppEEARS</a> · <a href="https://appeears.earthdatacloud.nasa.gov/help">官方操作说明</a></p>
+  </section>
+  </main>
+  <footer class="wrap footer"><span lang="en">Heat in Motion Lab</span><a href="about.html#contact">联系课题组</a></footer>
+</body>
+</html>
