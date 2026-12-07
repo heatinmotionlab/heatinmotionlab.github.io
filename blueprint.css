@@ -315,7 +315,12 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   transition: opacity 180ms ease;
 }
 .member-carousel button:is(:hover, :focus-visible, [aria-pressed="true"]) { opacity: 1; }
-.people-page #team .member-carousel .member-photo { margin: 0; aspect-ratio: 4 / 5; }
+.people-page #team .member-carousel .member-photo {
+  margin: 0;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
 .people-page #team .member-carousel [data-position="active"] .member-photo {
   filter: none;
   outline: 1px solid #f4f5ee80;
