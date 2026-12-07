@@ -289,8 +289,54 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 48px var(--space-3);
   }
-  .people-page #team .member-grid:not(:has(> [hidden])) > :nth-child(3) { grid-column: 4; }
-  .people-page #team .member-grid:not(:has(> [hidden])) > :nth-child(4) { grid-column: 2; }
+}
+.people-page #team .member-carousel {
+  width: min(100%, 760px);
+  margin-inline: auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.42fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(8px, 3vw, 32px);
+  touch-action: pan-y;
+}
+.member-carousel > li { grid-row: 1; }
+.member-carousel [data-position="previous"] { grid-column: 1; }
+.member-carousel [data-position="active"] { grid-column: 2; }
+.member-carousel [data-position="next"] { grid-column: 3; }
+.member-carousel h3, .member-carousel p { display: none; }
+.member-carousel button {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0;
+  background: transparent;
+  opacity: .64;
+  cursor: pointer;
+  transition: opacity 180ms ease;
+}
+.member-carousel button:is(:hover, :focus-visible, [aria-pressed="true"]) { opacity: 1; }
+.people-page #team .member-carousel .member-photo { margin: 0; aspect-ratio: 4 / 5; }
+.people-page #team .member-carousel [data-position="active"] .member-photo {
+  filter: none;
+  outline: 1px solid #f4f5ee80;
+  outline-offset: -1px;
+}
+.member-carousel-controls { display: flex; justify-content: center; gap: var(--space-2); margin-block: var(--space-2); }
+.member-carousel-controls button {
+  min-width: var(--control-height);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.member-carousel-controls button:disabled { opacity: .45; cursor: default; }
+#member-details { max-width: 36rem; margin-inline: auto; }
+#member-details:empty { display: none; }
+#member-details .member-bio { margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .member-carousel button, .people-page #team .member-photo { transition: none; }
 }
 .footer-info address { font-style: normal; }
 .resource-guide fieldset {
