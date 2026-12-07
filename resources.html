@@ -26,7 +26,7 @@
     <p class="eyebrow" lang="en">Open Data</p>
     <h1>数据资源</h1>
     <p class="intro">城市热环境研究常用的遥感影像、模拟工具和 GIS 数据。</p>
-    <ul class="links"><li><a href="#landsat">卫星遥感</a></li><li><a href="#simulation">微气候模拟</a></li><li><a href="#gis">GIS 数据</a></li><li><a href="#weather">气象观测</a></li><li><a href="#population">人口</a></li><li><a href="#mobility">出行与信令</a></li></ul>
+    <ul class="links"><li><a href="#landsat">卫星遥感</a></li><li><a href="#simulation">微气候模拟</a></li><li><a href="#gis">GIS 数据</a></li><li><a href="#weather">气象观测</a></li><li><a href="#population">人口</a></li><li><a href="#mobility">出行与信令</a></li><li><a href="#thermal-metrics">热舒适指标与实测</a></li><li><a href="#street-vision">街景影像与视频识别</a></li><li><a href="#hazards-health">洪涝与复合环境风险</a></li></ul>
   </div></div>
   <section class="wrap section" aria-labelledby="resource-start">
     <h2 id="resource-start">按研究任务选数据</h2>
@@ -113,6 +113,32 @@
       <li><details><summary>深圳交通与政府开放数据 · 按目录开放</summary><div class="topic-description"><p>在深圳市政府数据开放平台按交通运输局或关键词查找站点、线路、客流和停车等条目。检查当期是否开放下载、API 或需要申请。未找到时，可通过平台的数据申请或需求征集联系数源单位。</p><a href="https://opendata.sz.gov.cn/">深圳市政府数据开放平台</a></div></details></li>
       <li><details><summary>Strava Metro · 申请访问</summary><div class="topic-description"><p>通过官方合作或学术入口申请聚合步行与骑行数据。说明研究区、时期与用途，获批后核对路段统计字段及覆盖。样本来自平台使用者，可与计数器或调查数据对照。</p><a href="https://metro.strava.com/">Strava Metro 合作入口</a></div></details></li>
       <li><details><summary>纽约 TLC 出租车 · 公开下载</summary><div class="topic-description"><p>从 NYC TLC 按月份与车辆类别下载行程记录。用出租车分区表连接起终点分区，按时段汇总 OD；适合练习出行分析，也可作为纽约案例数据。</p><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC TLC 下载目录</a></div></details></li>
+    </ul>
+  </section>
+  <section class="wrap section" id="thermal-metrics">
+    <h2>热舒适指标与实测</h2>
+    <ul class="research-index">
+      <li><details><summary>MRT / Tmrt · 平均辐射温度</summary><div class="topic-description"><p>衡量人在某处接受的短波和长波辐射。街道设计对比可用 SOLWEIG；实测可用多方向辐射观测，或用黑球温度、同期气温、风速及球体参数估算。记录传感器高度、采样时段和日照条件。卫星地表温度不能直接代入 MRT。</p><a href="https://github.com/UMEP-dev/solweig#inputs-and-outputs">SOLWEIG 辐射与 Tmrt 输出</a></div></details></li>
+      <li><details><summary>UTCI · 通用热气候指数</summary><div class="topic-description"><p>输入同期气温、MRT、相对湿度或水汽压，以及距地面 10 米的风速。可用 pythermalcomfort 批量计算。使用行人高度实测风速时，先说明转换方法和局限；保留输入有效范围检查，并报告热应激等级和持续时长。</p><a href="https://pythermalcomfort.readthedocs.io/en/latest/documentation/models.html">pythermalcomfort 模型文档</a></div></details></li>
+      <li><details><summary>ERA5-HEAT · 现成的 MRT 与 UTCI</summary><div class="topic-description"><p>适合区域背景、跨城对比和长期热应激统计。在 Copernicus 数据库按日期和区域提取逐小时 MRT 或 UTCI。街道遮阴、树冠和建筑形态需要街区模型或实测另行刻画。</p><a href="https://cds.climate.copernicus.eu/datasets/derived-utci-historical">Copernicus 热舒适数据入口</a></div></details></li>
+    </ul>
+  </section>
+  <section class="wrap section" id="street-vision">
+    <h2>街景影像与视频识别</h2>
+    <ul class="research-index">
+      <li><details><summary>Mapillary · 街景影像与元数据</summary><div class="topic-description"><p>按研究区检索具有地理位置、拍摄时间和方向的影像，先抽查街段覆盖、季节和镜头视角，再按官方 API 及条款获取样本。绿视率应使用统一视场、方向和抽样规则，并报告没有影像的街段。</p><a href="https://help.mapillary.com/hc/en-us/articles/360010234680-Accessing-imagery-and-data-through-the-Mapillary-API">Mapillary API 获取说明</a></div></details></li>
+      <li><details><summary>Google Street View · 官方 API 与使用限制</summary><div class="topic-description"><p>适合先检查覆盖情况。若项目需要离线保存、批量分析、制作衍生数据或发布样本，先核对具体条款与授权。对于需长期归档的原始影像，可采用允许该用途的数据源或自行采集。</p><a href="https://developers.google.com/maps/documentation/streetview/policies">Google Street View 使用政策</a></div></details></li>
+      <li><details><summary>Mapillary Vistas · 分割训练与验证</summary><div class="topic-description"><p>带像素标注的街景样本，可用于测试植被、天空、道路、人行道等类别。获取前查看数据集许可和类别表；另留一批研究城市的影像做独立测试，避免把相邻帧分进训练和测试集。</p><a href="https://ai.meta.com/ai-for-good/datasets/mapillary-training-datasets/">官方训练数据集</a></div></details></li>
+      <li><details><summary>SAM 3 / SAM 3.1 · 第三代图像与视频分割</summary><div class="topic-description"><p>用类别词或示例定位目标并生成像素掩膜，可在视频中跟踪目标。项目仓库提供图像和视频示例，按说明申请权重、登录并核对许可。先用天空、树冠、人行道、骑行者等类别做小样本试验，再人工检查遮挡、逆光和远距离目标的误检漏检。</p><a href="https://github.com/facebookresearch/sam3">Meta 官方代码、权重与示例</a></div></details></li>
+      <li><details><summary>YOLO + ByteTrack / BoT-SORT · 检测与跟踪</summary><div class="topic-description"><p>适合固定机位下的人流、骑行量和过线计数。先用检测模型识别目标，再在单段视频内跟踪并汇总计数。保留帧率和时间戳，核查遮挡后的重复计数。若需要真实距离或速度，须另做相机标定和尺度验证。</p><a href="https://docs.ultralytics.com/modes/track/">Ultralytics 多目标跟踪文档</a></div></details></li>
+      <li><details><summary>自采照片、视频与热红外 · 现场观测</summary><div class="topic-description"><p>沿固定路线和时段同步记录 GPS、朝向、时刻和气象；普通影像用于提取可视特征，地表温度需用经标定的热红外仪器估计。抽样做人工标签和现场比对，发布结果优先用街段或时段汇总。</p><a href="https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html">OpenCV 相机标定说明</a></div></details></li>
+    </ul>
+  </section>
+  <section class="wrap section" id="hazards-health">
+    <h2>洪涝与复合环境风险</h2>
+    <ul class="research-index">
+      <li><details><summary>GPM IMERG · 降水</summary><div class="topic-description"><p>在 NASA 目录按事件日期选择降水产品、时段和空间范围。用于热浪后暴雨、复合高温洪涝事件与城市间流动的背景分析。核对累计口径，并对照地面雨量站。</p><a href="https://gpm.nasa.gov/data/directory">NASA 降水数据目录</a></div></details></li>
+      <li><details><summary>全国城市空气质量 · 官方汇总</summary><div class="topic-description"><p>查询生态环境部公布的城市空气质量和污染物汇总，用于筛选复合热暴露与污染事件。需要逐站逐小时历史值时，通过当地生态环境主管部门或监测机构查询可用产品或申请方式。</p><a href="https://www.mee.gov.cn/hjzl/dqhj/qgkqzlzk/">生态环境部全国空气质量状况</a></div></details></li>
     </ul>
   </section>
   </main>
