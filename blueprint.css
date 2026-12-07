@@ -190,6 +190,39 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
   line-height: 1.5;
 }
 .member-interests strong { display: block; color: var(--ink); }
+.people-page .hero { text-align: center; padding-block: var(--space-4); }
+.people-page .hero .links { justify-content: center; margin-top: var(--space-2); }
+.people-page #team .member-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-2);
+}
+.people-page #team .member-grid > li {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.people-page #team .member-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  object-position: center 30%;
+  filter: grayscale(1);
+  transition: filter 180ms ease;
+}
+.people-page #team .member-grid > li:hover .member-photo { filter: grayscale(0); }
+.people-page #team .member-grid .member-interests {
+  margin-top: var(--space-1);
+  padding: 0;
+  background: transparent;
+}
+@media (min-width: 55rem) {
+  .people-page #team .member-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 48px var(--space-3);
+  }
+  .people-page #team .member-grid:not(:has(> [hidden])) > :nth-child(3) { grid-column: 4; }
+  .people-page #team .member-grid:not(:has(> [hidden])) > :nth-child(4) { grid-column: 2; }
+}
 .footer-info address { font-style: normal; }
 .resource-guide fieldset {
   margin: 0;
