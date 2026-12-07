@@ -45,6 +45,27 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 .skip, .tiles li { background: var(--panel); }
 .filters input, .filters select { background: var(--panel); }
 .filters select option { background: var(--blueprint-panel); }
+#jin-rui .people-profile { border: 0; background: none; box-shadow: none; padding: 0; }
+#team .member-tools { margin-bottom: var(--space-3); }
+#team .member-grid { gap: var(--space-3); align-items: start; }
+#team .member-grid > li {
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--glass-highlight);
+}
+#team .member-grid h3 { font-size: 1rem; margin: 0 0 var(--space-1); }
+#team .member-grid .member-bio { font-size: .875rem; line-height: 1.65; }
+#team .member-grid .member-interests {
+  margin-top: var(--space-2);
+  padding: var(--space-1);
+  border-radius: 8px;
+  background: #80bfff1c;
+  font-size: .8125rem;
+  line-height: 1.5;
+}
+.member-interests strong { display: block; color: var(--ink); }
+.footer-info address { font-style: normal; }
 .resource-guide button[type=submit] { background: rgb(81 153 220 / 36%); }
 .tiles li, .filters input, .filters select, .people-profile,
 .resource-guide button, .guide-result button, .blueprint-cover {
