@@ -520,6 +520,11 @@ a.cover-pane:hover .cover-face { background: linear-gradient(145deg, #23639980, 
 }
 .site-footer { background-color: #0b2649; }
 .site-footer .footer-social li a {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   border-radius: 12px;
   box-shadow: var(--glass-highlight);
 }
